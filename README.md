@@ -20,9 +20,17 @@ The repository also holds an audit of Uguet & Jung (2027), "The economic impact 
 | `src/07_model_checks.py` | Numerical checks of the propositions in the manuscript, and the model figure |
 | `src/08_power.py` | Power of the planned tests (downloads SEC revenue data, no effects estimated) |
 | `src/09_paper_figures.py` | Sector figure and robustness numbers for the manuscript |
+| `src/10_human_validation.py` | Blind coding sheets for two people, and scoring (`make`, `score`); run `make` only once |
 
 Run: `pip install -r requirements.txt`, then each script from the repository root. Outputs go to `data/` and `results/`.
 Paper: in `paper/`, run `pdflatex manuscript`, `bibtex manuscript`, then `pdflatex manuscript` twice.
+
+## Blind human coding
+
+1. Send `data/validation/coder_1.xlsx` to one coder and `coder_2.xlsx` to another. Send nothing else: this repository contains the automated codes.
+2. Put the returned files back under the same names and run `python3 src/10_human_validation.py score`. It reports agreement between the two people and writes `disagreements.csv`.
+3. A third person fills in the empty columns, using only that file and the guide, and saves it as `adjudicated.csv`. Fields on which the coders agreed must stay as they are.
+4. Run `score` again. Only now are the human codes compared with the automated ones (`results/human_validation.json`).
 
 ## Limits to keep in mind
 

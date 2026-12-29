@@ -22,13 +22,23 @@ Unit: one incident at one organisation. Code only what the text says. Do not use
 
 ## How the codes were produced
 
-- Two independent automated coding passes read all 413 descriptions (`data/coding/pass_a.csv`, `pass_b.csv`).
+- Two independent automated coding passes read all 413 descriptions (`data/coding/pass_a.csv`, `pass_b.csv`). They also saw the organisation, the dates and the cause recorded by the tracker. The recorded cause may have influenced `cyber_status`; human coders do not see it.
 - Agreement on `stop_type`: 90%, Cohen's kappa 0.85. If both passes say there was a disruption: 87%, kappa 0.76.
 - The 42 disagreements on `disruption` or `stop_type` were decided one by one (`adjudicated.csv`, with reasons). Where the text uses the passive voice and names no actor ("was taken offline"), the decision is `unclear`.
 - The same rule was then applied to rows where both passes agreed, which moved 8 of them to `unclear` (`consistency_fixes.csv`). "As a precaution" counts as a deliberate shutdown even without a named actor. The search for such rows used a text pattern, so a few may remain.
 - `evidence` is always the pass B quote, also where the final code differs from pass B.
 - Other fields come from pass B; `other_fields_agreed` shows where the passes match on `cyber_status` and `sector`.
-- **No human has validated the codes yet.** Before publication, a researcher should code a random sample of at least 100 events blind and report agreement.
+- **No human has validated the codes yet.** Two people should code the random sample of 100 events in `data/validation/` blind (`docs/validation/guide.md`), and agreement is reported before publication.
 - One duplicate (Jennings County Schools, 7 December) is removed, which leaves 412 events.
 - In `data/events_coded.csv`, `precautionary` is renamed `self_initiated`, because the label also covers shutdowns made to contain a confirmed attack.
 - `loss_stated` is not used: the passes counted stolen funds and response costs, which the rule did not intend.
+
+## Clarifications for human coders (29 December 2026)
+
+Added after registration and before any human coding. They do not change the values or definitions above. They state how the automated passes were found to read unclear cases, so that people apply the same definitions. Full text: "Hard cases" in `docs/validation/guide.md`.
+
+- An organisation that calls its own problem a "cyber incident" or "cybersecurity incident" counts as `confirmed`.
+- A claim by a criminal group alone counts as `suspected`.
+- "Went down" or "went offline" without a cause or actor is `unclear`.
+- A shutdown chosen by a supplier counts as `precautionary`.
+- `stop_type` follows the reason why the system stopped, not later decisions such as closing a school.

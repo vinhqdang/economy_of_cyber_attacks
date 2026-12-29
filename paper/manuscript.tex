@@ -469,12 +469,12 @@ The private cutoff on $q$ is $c/l$ and the social one is $(c+e_c)/(l+e_x)$. The 
 
 \section{Codebook}\label{a:codebook}
 
-The unit is one incident at one organisation. Only the text of the description is used, without outside knowledge.
+The unit is one incident at one organisation. Coding uses the text of the description, without outside knowledge. The automated passes also saw the organisation's name, the dates and the cause recorded by the tracker, which may have influenced the attack status. Human coders will not see the recorded cause.
 
 \begin{description}\setlength{\itemsep}{2pt}
 \item[Disruption.] Yes, if any service, production, sale or internal operation was unavailable or degraded. Data theft alone is not a disruption.
-\item[Type of stop.] Self-initiated, forced, mixed or unclear, as defined in Section~\ref{s:data}. ``As a precaution'' counts as self-initiated even if no actor is named. Other passive descriptions without an actor are unclear.
-\item[Attack status.] \emph{Confirmed}: the organisation or an authority says there was an attack, an intrusion or unauthorised access. \emph{Suspected}: reports point to an attack without confirmation. \emph{Unknown}: the cause is not disclosed. \emph{Non-cyber}: a technical, accidental or other cause is given.
+\item[Type of stop.] Self-initiated, forced, mixed or unclear, as defined in Section~\ref{s:data}. ``As a precaution'' counts as self-initiated even if no actor is named. Other passive descriptions without an actor are unclear. A shutdown chosen by a supplier of the organisation also counts as self-initiated.
+\item[Attack status.] \emph{Confirmed}: the organisation or an authority says there was an attack, an intrusion or unauthorised access, or itself calls the event a cyber incident. \emph{Suspected}: reports point to an attack without confirmation. \emph{Unknown}: the cause is not disclosed. \emph{Non-cyber}: a technical, accidental or other cause is given.
 \item[Restoration.] Full, partial, none or unknown at the last date in the text.
 \item[Sector.] Main activity of the organisation, in ten groups.
 \item[Evidence.] Up to 25 consecutive words copied from the description that support the type of stop.
