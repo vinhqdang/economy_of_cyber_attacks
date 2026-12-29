@@ -1,6 +1,7 @@
-# Pre-registration draft: self-imposed shutdowns after cyber incidents
+# Pre-registration: self-imposed shutdowns after cyber incidents
 
-Draft, 29 December 2026. **Not registered yet.** To count as a pre-registration it must be submitted (for example on OSF) before 1 January 2027 for H1 and H3, or the start date of the sample must be moved to after the day of submission.
+**Registered on OSF on 29 December 2026** (https://osf.io/7awyz), under embargo until 31 December 2027.
+The OSF version is the binding one. This file is a copy of the text prepared for it and should not be changed; deviations are reported in the paper.
 
 ## 1. What has already been seen
 

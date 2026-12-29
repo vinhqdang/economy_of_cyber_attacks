@@ -1,6 +1,6 @@
 # Research plan: the net dividend of AI under cyber attack
 
-Draft, 29 December 2026. Not yet registered. The model, tests and power are now set out in `paper/manuscript.pdf` and `docs/preregistration.md`; where they differ from this plan, they replace it.
+Draft, 29 December 2026. The confirmatory tests were registered on OSF the same day (https://osf.io/7awyz). The model, tests and power are now set out in `paper/manuscript.pdf` and `docs/preregistration.md`; where they differ from this plan, they replace it.
 
 ## 1. Question
 

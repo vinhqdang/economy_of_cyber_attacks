@@ -3,7 +3,7 @@
 Work in progress: **how much of the productivity gain from AI survives attack losses, extra defence spending and self-imposed shutdowns?**
 
 - Manuscript: `paper/manuscript.pdf` (source `paper/manuscript.tex`)
-- Pre-registration draft, not yet registered: `docs/preregistration.md`
+- Pre-registration (OSF, 29 December 2026, https://osf.io/7awyz, embargoed until 31 December 2027): `docs/preregistration.md`
 - Research plan: `docs/research_plan.md`
 
 The repository also holds an audit of Uguet & Jung (2027), "The economic impact of cyberattacks"
