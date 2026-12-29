@@ -1,13 +1,19 @@
 # Economy of cyber attacks
 
-Work in progress: audit of Uguet & Jung (2027), "The economic impact of cyberattacks"
-(Journal of Digital Economy 6, 69-79, https://doi.org/10.1016/j.jdec.2026.07.001), and data for a follow-up study.
+Work in progress: **how much of the productivity gain from AI survives attack losses, extra defence spending and self-imposed shutdowns?**
+See `docs/research_plan.md`.
+
+The repository also holds an audit of Uguet & Jung (2027), "The economic impact of cyberattacks"
+(Journal of Digital Economy 6, 69-79, https://doi.org/10.1016/j.jdec.2026.07.001), which motivated the study.
 
 | Script | Purpose |
 |---|---|
 | `src/01_audit_published.py` | What the published coefficients imply (workers lost, sign of the broadband channel) |
 | `src/02_monte_carlo.py` | How the nonlinear estimator behaves when the true effect is zero |
 | `src/03_attack_data.py` | Monthly ransomware claims to 29 Dec 2026, and an outcome-only power check |
+| `src/04_sec_filings.py` | Quarterly SEC filings that mention a cybersecurity incident |
+| `src/05_balance_sheet.py` | Break-even arithmetic: AI gains against cyber costs |
+| `src/06_events.py` | Disruption events, Oct-Dec 2026: agreement between coding passes and who stopped the system |
 
 Run: `pip install -r requirements.txt`, then each script from the repository root. Outputs go to `data/` and `results/`.
 
@@ -20,3 +26,10 @@ Run: `pip install -r requirements.txt`, then each script from the repository roo
 - The hours-per-attack ratio assumes 900 working hours per semester; the 40.3 h benchmark covers IT staff only.
 - Ransomware counts are unverified claims by criminal groups. Country is missing for most records before 2024,
   and December 2026 is partial. They do not measure outages.
+- Event codes come from two automated passes and have not been validated by a human (`docs/codebook.md`).
+
+## Data credits
+
+- Cyber Attack Tracker, "Incident dataset", https://cyberattacktracker.com/dataset/, accessed 29 December 2026, CC BY 4.0.
+  `data/events_coded.csv` adds our own codes to a selection of its columns.
+- ransomware.live, SEC EDGAR, Eurostat and World Bank.

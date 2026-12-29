@@ -1,0 +1,414 @@
+id,disruption,stop_type,cyber_status,restored,sector,loss_stated,evidence
+eve-online-account-data-breach-2026-12-05,0,none,confirmed,na,ict_media,0,harvested EVE Online account data at scale until the access was detected and closed on Dec 9
+munich-re-cyberattack-2026-12-04,1,precautionary,confirmed,partial,finance,0,"as a precaution, took internet-facing systems offline"
+erie-insurance-data-breach-2026-12-21,1,precautionary,confirmed,no,finance,0,disabled some systems itself while it strengthens their security
+nice-airport-isoskele-data-breach-2026-12-24,0,none,confirmed,na,transport,0,The airport says its own systems were not hit and its online services are working normally.
+osaic-wealth-data-breach-2026-11-01,0,none,confirmed,na,finance,0,"an intruder had access to its systems from Nov 1 to Nov 9, 2026, exposing data"
+lloyds-outage-2026-11-27,1,unclear,unknown,unknown,finance,0,"were unable to log in, check balances, make payments or transfer money through the mobile app and internet banking"
+turnitin-data-breach-2026-10-01,0,none,confirmed,na,ict_media,0,attackers exploited flaws in its software and had access to its systems
+vanderbilt-ransomware-2026-11-09,1,mixed,confirmed,full,education,0,"told users to shut down devices and leave campus Wi-Fi. Brightspace, Outlook, OneDrive and other systems went down"
+doordash-ai-data-breach-2026-10-22,0,none,confirmed,na,retail,0,"attackers using AI tools accessed its systems between Oct 22 and Nov 25, exposing names, email addresses"
+freshbooks-outage-2026-12-17,1,precautionary,suspected,partial,ict_media,0,"""identified a security threat attempting to target our system"" the day before and isolated its systems"
+jagex-runescape-breach-2026-11-28,1,unclear,confirmed,full,ict_media,0,By Nov 29 logins had been restored and were stable
+cook-county-clerk-cyberattack-2026-11-26,1,precautionary,confirmed,full,public,0,took its online systems offline after a cybersecurity incident
+redsys-card-data-cyberattack-2026-11-30,0,none,confirmed,na,finance,0,"may have exposed the card number, CVV and expiry date of about 500,000 cards"
+wyoming-state-web-servers-cyberattack-2026-12-20,1,precautionary,confirmed,partial,public,0,state cybersecurity teams took those servers offline
+ohio-auditor-web-server-cyberattack-2026-10-25,1,precautionary,confirmed,no,public,0,"The threat was detected and quarantined, and the web server and online accounts were taken offline"
+premier-inn-booking-data-breach-2026-12-11,1,precautionary,confirmed,no,other,0,It switched off online booking amendments and cancellations
+vail-resorts-data-breach-2026-12-01,0,none,confirmed,na,other,0,critical systems were not affected
+sein-epilepsy-centre-data-breach-2026-12-02,0,none,confirmed,na,health,0,Its internal patient files were not affected and care continues.
+ardian-cyberattack-2026-12-16,1,unclear,confirmed,no,finance,0,"Its Trustview investor platform is unavailable ""until further notice."""
+uz-brussel-outage-2026-11-10,1,forced,noncyber,unknown,health,0,"The network, IT and phones at UZ Brussel failed"
+french-treasury-cyberattack-2026-12-09,1,precautionary,confirmed,no,public,0,several Treasury services were taken offline as a precaution during the investigation
+pacific-blue-cross-cyberattack-2026-11-25,1,mixed,confirmed,partial,finance,0,a cyberattack detected on Nov 25 that took its website and contact centre offline
+mycolorado-app-breach-2026-11-18,1,precautionary,confirmed,full,public,0,shut down the myColorado app
+air-force-cloud-one-2026-11-27,1,unclear,suspected,no,public,0,the breach has paused moving back-office applications onto the platform and blocked updates
+expedia-breach-2026-11-19,0,none,confirmed,na,other,0,its platforms remain safe to use
+luxembourg-igss-state-servers-cyberattack-2026-12-09,1,precautionary,confirmed,no,public,0,The affected systems were isolated and the servers are being reinstalled.
+itch-io-data-breach-2026-12-15,0,none,confirmed,na,ict_media,0,an attacker broke into one of its older servers on Dec 15 and stole a copy of its database
+streamamg-cyberattack-2026-12-06,1,precautionary,confirmed,partial,ict_media,0,suspended all services across its network as a precaution after a cyberattack
+alwaysdata-hosting-breach-2026-12-15,1,unclear,confirmed,full,ict_media,0,said services were restored on Dec 17
+krakow-city-services-cyber-incident-2026-12-24,1,precautionary,confirmed,no,public,0,"City hall has disconnected from the internet, switched off most online services"
+ulb-brussels-cyberattack-2026-12-07,1,precautionary,confirmed,partial,education,0,its IT teams cut access to information systems hosted on the university's own infrastructure as a precaution
+gatherwell-lottery-breach-2026-12-09,1,unclear,confirmed,full,other,0,The affected sites were offline for about five hours and back to normal on Dec 10.
+paycenter-cyberattack-2026-12-22,1,forced,confirmed,partial,finance,0,was hit by a cyberattack that stopped card payments and cash withdrawals from Dec 22
+bazaarvoice-breach-2026-10-15,0,none,confirmed,na,ict_media,0,was accessed without authorisation between Oct 15 and Oct 22
+cbrm-cyberattack-2026-12-02,1,precautionary,confirmed,partial,public,0,staff quickly shut down its internet systems
+nyc-subway-power-outage-2026-12-25,1,forced,noncyber,unknown,transport,0,"A loss of power disrupted the 1, 2 and 3 subway lines in Manhattan"
+chiomenti-law-firm-data-breach-2026-12-18,0,none,confirmed,na,other,0,had no impact on the firm's systems
+ers-texas-cyber-incident-2026-12-03,1,precautionary,confirmed,no,public,0,forced it to suspend ERS OnLine
+vimo-state-health-marketplaces-outage-2026-12-10,1,precautionary,confirmed,full,ict_media,0,New Mexico said its vendor took the system down for emergency maintenance.
+proximus-website-security-incident-2026-12-22,0,none,confirmed,na,ict_media,0,no customer database was involved and its services were not disrupted
+atlas-copco-cyberattack-2026-12-14,1,precautionary,confirmed,no,manufacturing,0,temporarily disconnected its internet-facing applications as part of remediation
+mcdrogerie-benu-customer-data-breach-2026-12-22,0,none,confirmed,na,retail,0,"The attackers copied names, addresses, email addresses, phone numbers and order details."
+texas-tceq-cyber-incident-2026-12-02,1,forced,confirmed,partial,public,0,was hit by a cyber incident on Dec 2 that took down its website and many of its phone lines
+total-waste-solutions-belgium-data-breach-2026-11-16,0,none,confirmed,na,ict_media,0,Attackers stole data from Total Waste Solutions
+trinity-college-dublin-cyberattack-2026-12-12,1,precautionary,confirmed,partial,education,0,Trinity College Dublin took some systems offline over the weekend
+godaddy-breach-claim-2026-11-26,0,none,suspected,na,ict_media,0,"The company has not confirmed a breach, and the group's claim has not been independently verified."
+university-of-basel-universe-breach-2026-12-17,0,none,confirmed,na,education,0,"attackers stole about 54,000 personal data records from Universe, its research portal"
+spain-dgt-traffic-authority-cyberattack-2026-12-21,1,mixed,confirmed,no,public,0,On Dec 22 the DGT suspended all of its online services on the advice of national cybersecurity bodies.
+booking-com-id-verification-vendor-breach-2026-12-17,0,none,confirmed,na,other,0,its own systems were not affected
+orange-fr-2026-10-21,1,forced,noncyber,full,ict_media,0,"lost calls, texts and mobile data from late morning on Oct 21 for close to ten hours"
+northsea-gnss-jamming-2026-11-09,1,forced,noncyber,full,transport,0,lost reliable GPS signal for about 20 minutes on the evening of Nov 9
+jennings-county-schools-hack-2026-12-06,1,forced,confirmed,partial,education,0,the hackers took down the building-control system that runs heat and lights
+wellsky-outage-2026-12-17,1,precautionary,suspected,no,ict_media,0,"took several care platforms offline ""out of an abundance of caution."""
+klm-uniform-supplier-data-breach-2026-12-24,0,none,confirmed,na,transport,0,says its own internal systems were not affected
+morgan-lewis-paradox-claim-2026-12-23,0,none,suspected,na,other,0,Morgan Lewis had not confirmed an attack as of Dec 26. The claim is unverified.
+frost-bank-outage-2026-12-27,1,unclear,unknown,partial,finance,0,"Frost Bank's app, online banking and website went down on the evening of Sunday, Dec 27"
+yahoo-mail-outage-2026-12-24,1,forced,noncyber,partial,ict_media,0,Yahoo blamed a power outage at a third-party data centre in Dublin.
+south-portland-cyber-2026-11-14,1,precautionary,confirmed,partial,public,0,The city's IT team shut down the network after finding a cybersecurity issue
+duke-university-cybersecurity-incident-2026-12-19,1,precautionary,confirmed,partial,education,0,Duke University restricted online access to Duke Stores and the Fuqua School of Business
+nsanet-outage-2026-11-17,1,unclear,noncyber,full,public,0,"suffered a 'temporary degradation' reported on Tuesday, Nov 17"
+verizon-911-pa-2026-11-15,1,unclear,unknown,unknown,ict_media,0,A Verizon problem intermittently blocked wireless 911 calls
+granicus-legistar-outage-2026-12-06,1,precautionary,suspected,full,ict_media,0,"suspended its Legistar legislative records platform and InSite after detecting what it called ""suspicious activity"""
+samsung-chip-division-supplier-breach-2026-12-06,0,none,confirmed,na,manufacturing,0,used it to reach the internal cloud of Samsung's semiconductor division between Dec 6 and Dec 8
+principal-financial-cyber-incident-2026-12-02,1,precautionary,confirmed,partial,finance,0,took all systems offline as a protective measure
+vodafone-uk-customer-data-breach-2026-12-22,1,precautionary,confirmed,unknown,ict_media,0,found unauthorised access to part of its digital systems on Dec 22 and took those systems offline
+casa-bitcoin-customer-data-breach-2026-12-13,0,none,confirmed,na,finance,0,an unauthorized third party accessed customer information in its subscription management system
+west-kelowna-cyberattack-2026-12-14,1,precautionary,confirmed,no,public,0,online property tax and utility accounts were taken offline
+trezor-skladon-customer-data-leak-2026-12-14,0,none,confirmed,na,manufacturing,0,"a data leak at its shipping and logistics partner Skladon had grown to 114,133 customers"
+erie-county-cyberattack-2026-12-19,1,precautionary,confirmed,full,public,0,Staff could not reach some systems and the network was taken offline to be fixed.
+posthog-ai-api-keys-breach-2026-12-06,0,none,confirmed,na,ict_media,0,an attacker chained a bug in its MCP server
+leons-furniture-black-friday-cyberattack-2026-11-27,1,precautionary,confirmed,full,retail,1,As a precaution it took in-store and distribution-centre systems offline
+nrg-energy-data-breach-2026-12-04,0,none,confirmed,na,energy_utilities,0,its power generation facilities and its ability to serve customers were not affected
+moraine-ohio-cyber-incident-2026-12-16,1,precautionary,confirmed,unknown,public,0,has disconnected affected systems
+oxnard-union-hsd-cyberattack-2026-12-04,1,precautionary,confirmed,no,education,0,had forced it to take most electronic work and communication offline while it investigates
+state-unemployment-systems-cyberattacks-2026-12-04,1,precautionary,confirmed,partial,public,0,at least seven states took their online claims portals offline
+alamogordo-ransomware-2026-12-11,1,forced,confirmed,partial,public,1,"a ""sophisticated"" ransomware attack on Friday, Dec 11 took all of its major systems offline"
+msecure-breach-2026-11-03,0,none,confirmed,na,ict_media,0,a hacker stole an encrypted copy of a customer database
+bow-valley-college-thesis-breach-2026-12-11,0,none,confirmed,na,education,0,there is no sign that its own systems were affected
+greece-gsis-cyberattack-2026-12-04,1,precautionary,confirmed,full,public,0,The government will take gov.gr and TAXISnet logins and related systems offline
+apcoa-blue-badge-data-breach-2026-12-18,0,none,suspected,na,transport,0,"data was exposed in a suspected cyberattack on a supplier, Mobile Worker Plus"
+cambridgeshire-councils-it-shutdown-2026-12-10,1,precautionary,noncyber,partial,public,0,disconnected their shared data centre from the internet after Microsoft warned
+sonnen-gesundheitszentrum-ransomware-2026-11-15,1,forced,confirmed,unknown,health,0,some practices have had to issue prescriptions and sick notes on paper
+orlando-health-cyber-event-2026-12-21,1,precautionary,confirmed,partial,health,0,had chosen to take some systems offline
+urmc-redwire-data-leak-2026-12-05,0,none,confirmed,na,health,0,"the incident ""has had no impact on University clinical and academic operations or patient care"""
+hellofresh-ai-data-breach-2026-12-21,0,none,confirmed,na,retail,0,"""unauthorized actors used AI powered methods to gain access to some information about our customers across our brands."""
+luxembourg-cadastre-cyberattack-2026-12-20,1,precautionary,confirmed,no,public,0,"including the national Geoportal (geoportail.lu), were temporarily suspended and were still down that afternoon"
+travelodge-booking-data-breach-2026-12-13,1,precautionary,confirmed,no,other,0,"As a precaution, online booking amendments and cancellations are temporarily disabled"
+portugal-justice-portal-defacement-2026-12-07,1,precautionary,confirmed,full,public,0,then taken offline
+trivago-deals-booking-data-breach-2026-12-20,0,none,confirmed,na,other,0,"""an unauthorized party accessed one of our systems and obtained certain booking information."""
+nash-county-banking-cyber-incident-2026-12-22,0,none,confirmed,na,public,0,unauthorized access to the county's banking information
+delta-it-outage-2026-12-03,1,unclear,unknown,full,transport,0,"delayed a small number of flights early on Thursday, Dec 3, after a brief IT disruption"
+prudential-outage-2026-11-19,1,precautionary,suspected,partial,finance,0,Prudential had taken systems offline as a precaution while it investigated activity on internal systems
+abrigo-sageworks-data-breach-2026-10-10,0,none,confirmed,na,ict_media,0,an intruder accessed its Sageworks Analyst platform
+journal-technologies-courts-2026-11-13,1,precautionary,suspected,partial,ict_media,0,shut public online access to case information at 20 California superior courts
+upper-arlington-schools-cyber-incident-2026-12-08,1,unclear,suspected,partial,education,0,"lost internet and phone service after what the superintendent called a ""cyber incident early this morning"""
+forgejo-codeberg-actions-exploit-2026-12-22,1,precautionary,confirmed,unknown,ict_media,0,"temporarily switched off Forgejo Actions, its build automation feature"
+yazio-data-breach-2026-11-15,0,none,confirmed,na,ict_media,0,an attacker used compromised technical credentials to get into one of its internal data analytics environments
+esso-mobil-gift-cards-2026-12-14,1,precautionary,confirmed,no,energy_utilities,0,took its gift card services offline after a cybersecurity incident
+ms365-2026-11-12,1,forced,noncyber,partial,ict_media,0,Exchange Online — the service behind business Outlook email — failed and cascaded into other Microsoft 365 services
+kirkland-ellis-data-breach-2026-10,0,none,confirmed,na,other,0,accessed some files on its network in October 2026
+international-bancshares-data-breach-2026-11-25,0,none,confirmed,na,finance,0,a threat actor stole sensitive customer information from an offsite cloud account
+lcbo-online-ordering-security-incident-2026-12-10,1,precautionary,suspected,no,retail,0,"took lcbo.com, its app and its wholesale ordering site offline on Dec 10"
+ukaea-cyber-incident-2026-12-09,1,precautionary,confirmed,partial,public,0,UKAEA closed some Microsoft services as a precaution
+fnac-darty-customer-data-breach-2026-12-21,0,none,confirmed,na,retail,0,an attacker had extracted data from one of the group's databases
+ircc-access-card-breach-2026-11-05,1,precautionary,confirmed,no,public,0,"a breach of the system that manages and issues employee access cards, and shut it down to investigate"
+cambria-county-cyber-incident-2026-12-07,0,none,confirmed,na,public,0,911 service is working and county offices are open
+helan-health-insurer-cyberattack-2026-12-12,1,precautionary,confirmed,full,finance,0,"The portal was taken offline on Saturday, Dec 12 and restored on Dec 16"
+uh-cleveland-2026-10-22,1,precautionary,confirmed,partial,health,0,"disconnected its systems from the internet, taking MyChart and other digital services offline"
+ridgewood-nj-cyber-incident-2026-12-20,1,precautionary,confirmed,no,public,0,shut down its internal computer network on Dec 20 after what it called a cyber incident
+equinor-cyber-2026-11-17,1,unclear,confirmed,unknown,energy_utilities,0,Equinor said it had not lost access to its systems but employees could have trouble with corporate applications.
+psn-outage-2026-11-18,1,unclear,unknown,full,ict_media,0,"PlayStation Network sign-in, the PS Store and online gaming/social features failed for about five and a half hours"
+leclerc-loyalty-card-breach-2026-12-18,0,none,confirmed,na,retail,0,it had found unauthorized access to a database of their personal data
+eclipse-adoptium-build-compromise-2026-12-24,1,precautionary,confirmed,full,ict_media,0,took its download API offline on Dec 24 after its build systems were compromised
+fifa-cyberattack-2026-11-26,0,none,confirmed,na,other,0,criminals accessed a small portion of its personal and business records
+publicis-starcom-n0n-claim-2026-12-25,0,none,suspected,na,other,0,Neither Publicis nor Starcom had confirmed an attack as of Dec 25.
+carmel-catholic-cyberattack-2026-12-02,1,unclear,suspected,unknown,education,0,"A student told the Scanner the Wi-Fi, bell system and student portal were down"
+paramount-inception-claim-2026-11-26,0,none,suspected,na,ict_media,0,"Paramount has not publicly addressed the claims, which are unverified."
+hashicorp-release-keys-theft-2026-12-05,0,none,suspected,na,ict_media,0,"Aikido found no malicious code in any release, release branch or production deployment."
+sainsburys-food-to-order-data-breach-2026-12-11,0,none,confirmed,na,retail,0,"Orders are going ahead as normal, and the main grocery website and app"
+rogers-customer-data-breach-2026-12-20,0,none,confirmed,na,ict_media,0,a third party accessed an internal system that staff use to serve internet and TV customers
+salling-group-employee-data-breach-2026-12-23,0,none,confirmed,na,retail,0,attackers accessed personal data of current and former employees
+rhode-island-judiciary-cyberattack-2026-12-27,1,mixed,confirmed,no,public,0,"went offline after a cyberattack on Sunday, Dec 27. ""Everything is down,"" a court spokesperson told The Providence Journal"
+delaware-county-pa-website-2026-12-21,1,precautionary,suspected,no,public,0,"took its government website offline on Dec 21 ""in order to investigate some issues in service."""
+microsoft-365-west-europe-outage-2026-12-14,1,forced,noncyber,full,ict_media,0,"were disrupted on Dec 14, mostly for users in Europe"
+alberta-government-data-breach-2026-12-12,1,precautionary,confirmed,no,public,0,certain systems had been taken offline as a precaution
+ohare-radar-2026-11-24,1,forced,noncyber,unknown,transport,0,after an outage of the ground surveillance radar and tracking system
+uk-law-firms-leak-site-2026-12-14,0,none,confirmed,na,other,0,"there was ""unauthorised access to part of our internal document storage system"""
+nautadutilh-microsoft-365-breach-2026-12-14,0,none,confirmed,na,other,0,an unauthorized third party got into parts of its Microsoft 365 environment
+dias-greece-payment-system-ai-cyberattack-2026-12-21,0,none,confirmed,na,finance,0,"DIAS says payments kept running normally, no money was lost"
+port-of-rotterdam-cyber-incident-2026-11-30,0,none,confirmed,na,transport,0,Shipping and port operations were not affected
+zerotier-data-breach-2026-12-18,0,none,confirmed,na,ict_media,0,attackers had access to its internal systems from Dec 18 to 22
+mri-ctm-econtracts-outage-2026-12-13,1,precautionary,suspected,full,ict_media,0,"""quarantined the affected systems as a precaution to protect our clients and their data"""
+sostrene-grene-webshop-breach-2026-12-25,0,none,confirmed,na,retail,0,someone gained unauthorised access through its webshop and obtained the email addresses
+greek-pharmacies-ransomware-2026-12-11,1,forced,confirmed,unknown,health,0,"Ransomware encrypted files at pharmacies in Attica and other parts of Greece, disrupting access to prescription records"
+rolex-customer-data-breach-2026-12-19,0,none,confirmed,na,manufacturing,0,their data was taken in a cyberattack the Geneva watchmaker discovered in early December
+faa-nationwide-ground-stop-2026-11-13,1,forced,noncyber,full,transport,0,the FAA stopped all departures at every US airport after a telecommunications failure hit
+carnegie-mellon-ai-cyberattack-2026-12-18,1,precautionary,confirmed,partial,education,0,took several networks offline to limit the damage
+fincen-intrusion-2026-11-24,1,precautionary,confirmed,partial,public,0,It took some systems offline and granted relief to filers who couldn't submit reports
+dusseldorf-airport-it-outage-2026-12-21,1,forced,noncyber,full,transport,0,An IT network failure stopped operations at Düsseldorf Airport
+basware-e-invoicing-cyberattack-2026-12-15,1,precautionary,confirmed,unknown,ict_media,0,"systems taken offline have delayed invoices and payments in Finland, Belgium and France"
+payment-vendors-breach-2026-11-19,0,none,confirmed,na,finance,0,attackers accessed marketing data held by vendors that may include some customer names and email addresses
+telenor-no-2026-10-08,1,forced,noncyber,partial,ict_media,0,A Telenor network fault that began at 15:15 local time on Oct 8 disrupted calls
+ladwp-payment-portal-attempted-cyberattack-2026-12-06,1,precautionary,suspected,partial,energy_utilities,0,"took the affected servers offline, shutting down its My Account billing and payment portal"
+bred-banque-populaire-cyberattack-2026-12-01,1,precautionary,confirmed,partial,finance,0,The bank cut off its website and mobile app as an emergency measure
+vandalia-ohio-cyber-incident-2026-12-25,1,precautionary,suspected,partial,public,0,"Staff isolated the incident, limited internet access and shut down city software and email."
+state-department-shifts-breach-2026-11-23,1,precautionary,confirmed,no,public,0,offline after a breach
+france-interior-ministry-hesperis-phones-2026-12-24,1,precautionary,suspected,no,public,0,France's Interior Ministry suspended HESPERIS
+korea-customs-traveller-data-ai-cyberattack-2026-12-22,0,none,confirmed,na,public,0,a suspected AI-assisted attack on its online customs declaration site may have exposed data
+mcmaster-university-data-posted-2026-11-27,0,none,confirmed,na,education,0,"there has been no impact on its operations, services or systems"
+us-banks-outage-2026-11-16,1,forced,noncyber,full,finance,0,Chase blamed a software bug in on-premise hardware systems
+universite-de-sherbrooke-cyberattack-2026-11-27,1,precautionary,confirmed,partial,education,0,"as a precaution, suspended several IT services and limited access to others"
+guitar-center-payment-card-breach-2026-11-27,0,none,confirmed,na,retail,0,"Guitar Center has not said how the breach happened, how long it lasted or whether online or in-store sales were affected"
+spokane-colleges-network-security-incident-2026-12-14,1,precautionary,suspected,no,education,0,shut down its online systems after a network security incident on Dec 14
+ofgem-microsoft-vulnerability-cyberattack-2026-12-16,1,precautionary,confirmed,partial,public,0,was temporarily taking a small number of online services offline
+lowes-spectrum-card-skimmer-2026-12-12,0,none,confirmed,na,retail,0,found code designed to steal payment card details on checkout pages
+lighter-exploit-2026-11-16,1,precautionary,confirmed,full,finance,0,"Lighter switched to Guardian mode, pausing withdrawals and new pools"
+belgium-fps-finance-data-theft-2026-12-18,0,none,confirmed,na,public,0,Security systems detected the attack and the data transfer was stopped.
+seminole-county-clerk-cyberattack-2026-10-28,1,forced,confirmed,partial,public,0,Its website went down and its offices closed on Oct 29
+mississippi-dot-cyberattack-2026-12-13,0,none,confirmed,na,public,0,All MDOT systems remain operational
+axpo-cyberattack-2026-12-16,0,none,confirmed,na,energy_utilities,0,"Its grids and power plants were ""not affected"" and are operating normally"
+ivanti-itsm-cloud-ai-cyberattack-2026-12-17,1,precautionary,confirmed,no,ict_media,0,Ivanti took all of its cloud-hosted IT service management (ITSM) environments offline on Dec 21
+cendyn-las-vegas-hotels-breach-2026-12-04,0,none,confirmed,na,ict_media,0,guest and reservation information was accessed in an incident at its booking service provider
+jysk-poland-b2b-data-breach-2026-12-02,1,precautionary,confirmed,unknown,retail,0,JYSK blocked access to the affected part of the store
+tauron-customer-data-cyber-incident-2026-12-17,1,unclear,confirmed,unknown,energy_utilities,0,Some customer-service channels may be temporarily unavailable.
+nova-scotia-government-cyberattack-2026-11-30,0,none,confirmed,na,public,0,an attacker posing as IT support got an employee to click a link in a cyber incident on Nov 30
+wvu-parkersburg-cybersecurity-incident-2026-12-19,1,precautionary,confirmed,no,education,0,isolated the affected systems and took the wider campus network offline as a precaution
+omega-online-store-breach-2026-11-27,1,precautionary,confirmed,unknown,manufacturing,0,It shut down the store and fixed the flaw.
+scylladb-cloud-breach-2026-12-16,0,none,confirmed,na,ict_media,0,"reached private source code, credentials and customer data"
+queens-library-ransomware-2026-11-04,1,forced,confirmed,full,public,0,"a ransomware attack that took down public Wi-Fi, on-site computers, the website, the mobile app and e-borrowing"
+unm-health-2026-10-26,1,precautionary,confirmed,partial,health,0,diverted all ambulance traffic away from New Mexico's only Level I trauma center as a precaution
+yodeck-digital-signage-breach-2026-12-19,1,mixed,confirmed,partial,ict_media,0,"Screens went blank or behaved unexpectedly. Yodeck took the platform offline early on Sunday, Dec 20"
+binance-hack-2026-10-29,1,precautionary,confirmed,partial,finance,1,Binance halted trading and suspended deposits and withdrawals.
+quest-diagnostics-quanum-breach-2026-10-21,1,unclear,confirmed,full,health,0,the system was restored by Oct 23
+clarkesville-ransomware-2026-11-25,1,forced,confirmed,unknown,public,0,ransomware affected some city computer systems
+mistral-ai-vibe-sandbox-breach-2026-11-03,0,none,confirmed,na,ict_media,0,an intruder had accessed some of its Vibe sandboxes
+wizz-air-account-data-breach-2026-12-10,0,none,confirmed,na,transport,0,email addresses for wizzair.com accounts were accessed
+acquia-security-incident-2026-11-19,1,precautionary,confirmed,partial,ict_media,0,It took the Cloud API offline on Nov 22
+suez-water-portals-cyberattack-2026-12-24,1,precautionary,confirmed,no,energy_utilities,0,"suspended its national customer portal, Tout sur mon eau, and local portals after a cyberattack"
+myschoolworx-enrollment-data-breach-2026-11-23,1,precautionary,confirmed,no,ict_media,0,It disabled the portal the next day
+nbc-news-cyber-incident-2026-12-03,1,precautionary,confirmed,no,ict_media,0,took that environment offline and put a workaround in place
+empower-customer-data-breach-2026-12-15,0,none,confirmed,na,finance,0,"It says no funds were taken, its systems are fully operational"
+nky-911-outage-2026-11-20,1,unclear,unknown,full,public,0,911 calls in Kenton and Campbell counties in Northern Kentucky and Butler and Warren counties in Ohio failed to connect
+caixa-geral-depositos-cyberattack-2026-12-20,1,precautionary,confirmed,full,finance,0,"It suspended its website, the Caixadirecta app and homebanking as a precaution."
+missoula-schools-cyber-incident-2026-12-09,1,precautionary,confirmed,no,education,0,"mainly staff computers, some of which were taken offline"
+us-cyber-command-networks-hack-2026-12-10,0,none,suspected,na,public,0,The Pentagon has not confirmed the Cyber Command breach.
+apple-outage-2026-11-17,1,forced,noncyber,partial,ict_media,0,Apple said an internal update — not a cyberattack — caused the outages
+east-midlands-ambulance-data-breach-2026-12-07,0,none,confirmed,na,health,0,"999 call handling, emergency ambulances and non-emergency patient transport are running as normal"
+chu-bordeaux-data-leak-2026-11-23,0,none,confirmed,na,health,0,identity and health data of nearly four million current and former patients had been published on the dark web
+nycers-vendor-ransomware-2026-12-06,0,none,confirmed,na,public,0,NYCERS' own systems were not breached
+sap-github-source-code-2026-11-27,1,precautionary,confirmed,unknown,ict_media,0,"the company restricted GitHub access, paused automated development pipelines and rotated code-signing keys"
+cromwell-schools-cyber-incident-2026-12-21,1,precautionary,confirmed,partial,education,0,The district took affected systems offline and restricted network access as a precaution
+mutual-of-omaha-data-breach-2026-10-30,0,none,confirmed,na,finance,0,an intruder accessed one of its internal servers
+w3c-html-validator-breach-2026-12-19,1,precautionary,confirmed,no,ict_media,0,"the CSS, feed, RDF and link checkers are suspended as a precaution"
+peninsula-lance-2026-11-20,1,precautionary,confirmed,partial,energy_utilities,0,temporarily shut the operation down
+amtrak-dc-hold-2026-11-16,1,forced,noncyber,partial,transport,0,local municipal officials placed a hold on the tracks just north of the city
+geneva-university-hospitals-it-outage-2026-12-21,1,forced,noncyber,partial,health,0,Geneva University Hospitals lost its IT systems in the early hours of Dec 21
+fidelity-international-data-breach-2026-12-22,0,none,confirmed,na,finance,0,"an unauthorised third party obtained their name, email address, date of birth and postcode"
+tableonline-restaurant-booking-breach-2026-12-23,0,none,confirmed,na,ict_media,0,an old reservation system was breached
+hotschedules-outage-2026-12-12,1,precautionary,suspected,partial,ict_media,0,Fourth said it detected suspicious activity on Dec 12 and took potentially affected systems offline
+monadnock-hospital-cyber-2026-11-09,1,unclear,confirmed,partial,health,0,"moved to paper charting, diverted ambulances and cancelled elective surgery"
+dusseldorf-airport-baggage-fault-2026-12-26,1,unclear,noncyber,full,transport,0,A technical fault disrupted baggage check-in at Düsseldorf Airport on the morning of Dec 26.
+aena-parking-data-breach-2026-12-14,0,none,confirmed,na,transport,0,Aena says its airports are operating normally and existing parking bookings remain valid.
+somerset-council-cyberattack-2026-11-30,1,precautionary,confirmed,partial,public,0,took a small number of systems offline as a precaution
+new-plymouth-sd-2026-11-10,1,precautionary,suspected,unknown,education,0,"stopped using its computers and network, and cancelled classes at all three schools"
+texas-workforce-commission-outage-2026-12-04,1,precautionary,confirmed,partial,public,0,has kept its unemployment benefits portal and four other online systems offline
+range-wilko-homebase-data-breach-2026-12-15,1,precautionary,confirmed,unknown,retail,0,CDS shut down the affected systems
+waianae-coast-health-center-cyberattack-2026-12-08,1,forced,confirmed,no,health,0,was experiencing a cyberattack affecting its computer systems
+tesco-whoosh-supplier-breach-2026-12-10,0,none,confirmed,na,retail,0,It has diverted all Whoosh orders through other providers.
+paribu-hack-2026-12-22,1,precautionary,confirmed,partial,finance,1,Deposits and withdrawals were suspended.
+gskill-website-malware-2026-12-04,1,precautionary,suspected,no,manufacturing,0,G.SKILL quietly removed most software downloads from its product pages
+miami-fedex-overrun-2026-11-25,1,forced,noncyber,full,transport,0,The FAA briefly halted arrivals for close to two hours
+bitrise-artex-2026-11-13,1,precautionary,confirmed,unknown,ict_media,0,then turned off the whole platform about four hours later
+rcs-england-iscp-cyberattack-2026-12-15,1,precautionary,confirmed,no,education,0,the museum and archive catalogue was also taken offline as a precaution
+endesa-supplier-data-breach-2026-12-09,0,none,confirmed,na,energy_utilities,0,"an attack on a technology supplier exposed names, phone numbers, email addresses and national ID (DNI) numbers"
+brunello-cucinelli-cyberattack-2026-12-15,0,none,confirmed,na,manufacturing,0,Stores and management systems are operating normally.
+linxo-credit-agricole-data-breach-2026-12-14,1,precautionary,confirmed,partial,finance,0,Services were suspended on Dec 15
+bank-of-cyprus-suspected-cyberattack-2026-12-27,1,precautionary,suspected,full,finance,0,Three insurance apps and portals were taken offline as a precaution.
+n-able-mail-assure-outage-2026-11-16,1,precautionary,confirmed,full,ict_media,0,then disabled UI and API access
+highlands-school-district-outage-2026-12-03,1,forced,suspected,no,education,0,malicious software had encrypted several district computers
+chainflip-hack-2026-11-21,1,precautionary,confirmed,no,finance,1,"Chainflip paused swaps, deposits and withdrawals at 08:31 UTC"
+czech-interior-ministry-cyberattack-2026-12-10,1,precautionary,confirmed,partial,public,0,it had taken extraordinary security measures and temporarily disconnected its systems
+aj-bell-cyberattack-2026-12-11,1,precautionary,confirmed,full,finance,0,Some online services were taken offline and then restored.
+epal-lisbon-water-cyberattack-2026-12-08,1,precautionary,confirmed,no,energy_utilities,0,It took its website offline as a precaution
+college-board-cyberattack-2026-11-26,1,precautionary,confirmed,partial,education,0,It suspended the CSS Profile
+blackboard-lms-security-incident-2026-12-26,1,precautionary,confirmed,partial,ict_media,0,Blackboard took its learning management system offline worldwide on Dec 26
+omaha-douglas-county-cyberattack-2026-12-13,1,forced,confirmed,partial,public,0,"A cyberattack on Sunday morning, Dec 13, knocked out IT systems"
+railaway-sbb-customer-data-breach-2026-12-24,0,none,confirmed,na,transport,0,"personal data of about 31,000 online shop customers was accessed through a security flaw at a technology partner"
+dwp-cyber-incident-2026-11-26,1,precautionary,confirmed,partial,public,0,took almost all of its public-facing online services offline after unusual activity was identified
+aws-use1-2026-11-15,1,unclear,unknown,full,ict_media,0,"reported sign-up errors, authentication problems and connectivity issues across 11 services"
+bastion-hotels-guest-data-breach-2026-12-22,0,none,confirmed,na,other,0,"The attackers took guests' names, contact details and booking records."
+virginia-state-agencies-cyberattack-2026-12-09,1,precautionary,confirmed,full,public,0,"systems were ""quarantined immediately and rebuilt within a number of hours"""
+pse-poland-grid-operator-website-cyberattack-2026-12-21,1,precautionary,confirmed,partial,energy_utilities,0,"temporarily shut its main website, pse.pl, on Dec 21 after a cyberattack"
+cegid-banking-platforms-cyberattack-2026-12-20,1,precautionary,confirmed,no,ict_media,0,As a precaution it took two platforms offline that connect companies with their banks
+apereo-cas-zero-day-ai-intrusions-2026-10-04,0,none,confirmed,na,other,0,"The attacker stole about 9,000 multi-factor authentication seeds"
+ag-insurance-data-breach-2026-12-08,0,none,confirmed,na,finance,0,services are running normally and the incident was quickly contained
+intersolve-gift-card-cyberattack-2026-12-02,1,precautionary,confirmed,no,finance,0,took its platform offline on the evening of Dec 2 after a cybersecurity incident
+azure-storage-outage-2026-12-13,1,forced,noncyber,unknown,ict_media,0,"A Microsoft Azure outage beginning about 17:30 UTC on Sunday, Dec 13 hit Azure Storage"
+xbox-sign-in-outage-2026-12-22,1,forced,noncyber,full,ict_media,0,"Xbox put it down to a ""syncing error"" in its servers"
+valais-public-employees-data-theft-2026-12-09,0,none,confirmed,na,other,0,Personal data on public employees in the Swiss canton of Valais was stolen
+globe-and-mail-data-breach-2026-11-22,0,none,confirmed,na,ict_media,0,an unauthorized party accessed an internal system holding customer contact information
+snappi-bank-cyberattack-2026-12-24,0,none,confirmed,na,finance,0,Its services are running normally
+philadelphia-parking-authority-duncan-outage-2026-12-28,1,precautionary,suspected,no,public,0,"disabled the service because of ""a security incident involving one of its other clients"""
+new-look-cyber-incident-2026-12-11,1,precautionary,confirmed,partial,retail,0,"as a precaution, paused trading on its website and app"
+laderach-customer-data-breach-2026-12-02,1,precautionary,confirmed,unknown,manufacturing,0,"It shut the affected systems, informed police and authorities"
+coinbase-deposit-bug-exploit-2026-12-25,0,none,confirmed,na,finance,1,"there was ""no access to Coinbase systems or accounts."""
+lyceum-agent-attack-2026-11-09,1,precautionary,confirmed,full,ict_media,0,Lyceum shut down its platform after spotting suspicious activity
+roland-berger-sanguis-claim-2026-12-26,0,none,suspected,na,other,0,"The reports carry no statement from Roland Berger, and the claim is unverified."
+solidaris-brabant-data-theft-2026-12-14,0,none,confirmed,na,finance,0,Branches remain open and the app with itsme login still works.
+pipedream-cyberattack-outage-2026-12-02,1,precautionary,confirmed,partial,ict_media,0,Pipedream took the entire service offline
+maerki-baumann-data-theft-2026-12-01,0,none,confirmed,na,finance,0,its central IT was unaffected and operations continued
+kyiv-independent-ai-cyberattack-2026-11-04,1,forced,confirmed,unknown,ict_media,0,its website was disrupted and hackers got into its content management system and newsletter service
+lax-ground-stop-radar-outage-2026-12-18,1,forced,unknown,full,transport,0,put a ground stop on Los Angeles International Airport from 6:11 p.m. to 7:29 p.m. PT
+luxembourg-central-bank-coin-shop-breach-2026-12-24,1,precautionary,suspected,no,finance,0,online shop for collector coins has been suspended as a precaution
+miami-airport-network-outage-2026-12-18,1,forced,unknown,full,transport,0,"a network outage is currently affecting operations, including our baggage handling system."
+ahold-delhaize-2026-10,1,precautionary,confirmed,full,retail,0,took systems offline across most of its US and European brands after a cyberattack
+jackson-madison-schools-cyberattack-2026-11-29,1,mixed,confirmed,partial,education,1,he said servers were unplugged and the TBI and the district's insurer were called
+energir-customer-data-cyberattack-2026-12-03,1,precautionary,confirmed,partial,energy_utilities,0,The company shut its portals as a precaution
+credibom-customer-data-breach-2026-12-17,0,none,confirmed,na,finance,0,"It found no unauthorised access to its own systems, and its services are running normally."
+lithuania-defence-ministry-email-hack-2026-12-22,0,none,confirmed,na,public,0,servers handling public email for the Defence Ministry and the armed forces were breached
+lot-claims-provider-breach-2026-12-12,0,none,confirmed,na,transport,0,"Attackers used login credentials obtained from the provider; the access was detected and blocked, but some data was downloaded."
+tiktok-outage-2026-11-24,1,forced,noncyber,full,ict_media,0,the TikTok app would not open or load videos for many users
+vodafoneziggo-frontwave-breach-2026-12-16,1,precautionary,confirmed,no,ict_media,0,voucher redemption is suspended
+unigift-data-breach-2026-12-20,0,none,confirmed,na,other,0,the balances on valid vouchers are intact
+interac-ai-assisted-breach-2026-11-23,0,none,confirmed,na,finance,0,"Interac Debit, e-Transfer and Interac Verified were not affected"
+apple-safepay-ransom-claim-2026-12-21,0,none,suspected,na,ict_media,0,The claim has not been verified and Apple has not confirmed any breach.
+nestle-emperador-ransom-claim-2026-12-06,0,none,confirmed,na,manufacturing,0,says its operations and ability to serve customers are unaffected
+huntington-bank-breach-claim-2026-12-10,0,none,suspected,na,finance,0,it had seen no disruption to systems or impact on customer accounts
+fortra-cobalt-strike-cyberattack-2026-11-30,1,precautionary,confirmed,partial,ict_media,0,It took the Cobalt Strike download server offline on Nov 30 (restored Dec 8)
+abacus-research-cyberattack-2026-12-09,1,precautionary,confirmed,partial,ict_media,0,Several internal servers were disconnected and internal operations restricted.
+canada-government-ai-cyberattack-2026-12-01,1,precautionary,confirmed,full,public,0,the NEXCOL export permit system was taken offline as a precaution and later restored
+sig-geneva-customer-data-theft-2026-12-16,0,none,confirmed,na,energy_utilities,0,"no disruption to power, water or gas supply has been reported"
+beta-bionics-cybersecurity-incident-2026-11-04,0,none,confirmed,na,manufacturing,0,"It has found no impact on its products, patient safety or ability to meet patient needs"
+optimizely-supply-chain-2026-11-16,0,none,confirmed,na,ict_media,0,"add malicious JavaScript to customer snippets, so the code ran on major websites"
+rocky-view-county-cybersecurity-incident-2026-12-13,1,unclear,confirmed,no,public,0,a cybersecurity incident that began late on Dec 13 has disrupted some of its IT systems
+extenso-residential-parking-breach-2026-12-20,0,none,confirmed,na,transport,0,a hacker got into the parking permit portal run by its provider Extenso
+jennings-county-schools-cyberattack-2026-12-07,1,forced,confirmed,partial,education,0,"after hackers disrupted heating, HVAC, lighting, Wi-Fi and classroom technology"
+delta-inception-data-claim-2026-12-02,0,none,confirmed,na,transport,0,Cybernews said at the time that there was no evidence Delta had been breached.
+agent-framework-pypi-2026-11-17,0,none,confirmed,na,ict_media,0,the framework still worked while the malware collected data
+walletconnect-data-breach-2026-12-21,0,none,confirmed,na,finance,0,someone had accessed some of its internal systems on Dec 21 and 22
+allstate-outage-2026-11-23,1,precautionary,confirmed,partial,finance,1,it took applications offline and suspended access to certain systems
+norse-atlantic-suspension-2026-11-26,1,precautionary,noncyber,no,transport,1,Norse Atlantic Airways suspended all flights
+bpost-cyberattack-2026-12-19,1,unclear,confirmed,full,transport,0,leaving many online retailers unable to create shipping labels in the last week before Christmas
+tu-delft-lab-research-data-theft-2026-10,0,none,confirmed,na,education,0,hackers broke into the digital systems of one of its laboratories in October 2026 and stole research data
+travis-perkins-cyber-incident-2026-12-10,1,precautionary,confirmed,no,retail,0,it had restricted access to its website as a precaution
+campanile-hotel-booking-breach-2026-12-18,0,none,confirmed,na,other,0,an unauthorised person was able to view hotel booking data and may have copied some of it
+occident-insurance-data-breach-2026-12-22,0,none,confirmed,na,finance,0,it had detected unauthorised access to basic data on some policyholders
+wallonia-brussels-federation-cyber-incident-2026-12-27,1,unclear,confirmed,no,public,0,"Several IT systems were disrupted, leaving some services unavailable or hard to reach."
+la-ciotat-city-website-hack-2026-12-25,1,forced,confirmed,unknown,public,0,"The website of La Ciotat, a town of about 38,000 people near Marseille, was defaced on Dec 25."
+france-labour-health-ministries-cyberattack-2026-12-06,0,none,confirmed,na,public,0,The ministries say essential services remain operational
+chu-guadeloupe-2026-11-21,1,forced,confirmed,partial,health,0,IT and telephone systems at the University Hospital of Guadeloupe went down
+state-department-systems-offline-2026-12-17,1,precautionary,suspected,no,public,0,The US State Department took some of its systems offline
+redis-ci-cd-compromise-2026-12-14,0,none,confirmed,na,ict_media,0,two compromised GitHub accounts belonging to Redis engineers were used to push workflows designed to steal CI/CD secrets
+fbi-ncic-hack-2026-11-20,0,none,suspected,na,public,0,It is unclear whether attackers accessed sensitive records or affected the system's availability.
+ansible-galaxy-registry-breach-2026-12-07,1,precautionary,confirmed,no,ict_media,0,the site would stay down during the investigation
+jpmorgan-data-leak-claim-2026-12-08,0,none,suspected,na,finance,0,We are actively investigating and have found no evidence this is true
+yotpo-data-breach-2026-12-10,0,none,confirmed,na,ict_media,0,an unauthorized third party accessed one of its systems and downloaded customer data
+1password-breach-2026-11-14,0,none,confirmed,na,ict_media,0,"pushed malicious code into a live system, where it ran for about 24 minutes before it was rolled back"
+vestwell-state-retirement-plans-breach-2026-11-30,0,none,confirmed,na,finance,0,no participant funds were taken
+iberia-lost-luggage-system-breach-2026-12-24,0,none,confirmed,na,transport,0,someone gained unauthorised access to the system it uses to manage lost luggage
+national-park-service-security-incident-2026-12-11,0,none,suspected,na,public,0,there appear to be no operational or critical disruptions
+tacoma-city-cyber-incident-2026-12-10,1,precautionary,confirmed,partial,public,0,Its technology team has isolated known and suspected systems
+digitec-galaxus-partner-data-theft-2026-12-18,0,none,confirmed,na,retail,0,It stresses that its own systems were not hacked.
+hargreaves-lansdown-data-breach-2026-12-09,0,none,confirmed,na,finance,0,client money and investments are safe and that its website and app are working
+edoc-innovations-credit-unions-2026-12-09,1,precautionary,confirmed,unknown,ict_media,0,it took the servers offline immediately
+meta-outage-2026-12-14,1,forced,noncyber,full,ict_media,0,a technical issue in an internal system disrupted some of our services. This was not a cyber attack.
+eu-fridge-hack-2026-11-02,1,forced,confirmed,unknown,retail,0,"refrigeration equipment at at least 115 supermarkets in Belgium, the Netherlands, Sweden, Luxembourg, Ireland, Romania and Estonia was shut down"
+algonquin-dam-cyberattack-2026-11-16,0,none,confirmed,na,public,0,the state says the dam remained safe and fully operational
+labour-party-cyber-incident-2026-12-09,1,precautionary,confirmed,no,other,0,has taken its digital tools offline while it responds
+czech-erecept-suspected-cyberattack-2026-12-11,1,precautionary,suspected,full,public,0,shut down the national e-prescription system eRecept
+american-bar-association-ai-cyberattack-2026-11-24,1,precautionary,confirmed,no,other,0,"The American Bar Association took its website offline on Nov 24, 2026"
+chop-network-outage-2026-12-13,1,forced,noncyber,full,health,0,"knocked out the Children's Hospital of Philadelphia's digital systems, websites and phone lines"
+foxconn-whitearmor-cyberattack-2026-11-29,0,none,confirmed,na,manufacturing,0,operations are running normally with no material impact
+floa-customer-iban-data-leak-2026-12-15,0,none,confirmed,na,finance,0,a third party accessed customer information and extracted it without authorisation
+totalenergies-belgium-customer-portal-breach-2026-12-23,1,precautionary,confirmed,no,energy_utilities,0,TotalEnergies closed its online customer area and app for Belgian electricity and gas customers
+arizona-state-payroll-cgi-outage-2026-12-09,1,precautionary,confirmed,partial,ict_media,0,took all hosted Advantage environments offline as a precaution
+elgo-dimitra-greece-cyberattack-2026-12-23,1,precautionary,confirmed,no,public,0,suspended some of its digital applications after a cyberattack detected on Dec 23
+bgl-bnp-paribas-online-banking-outage-2026-12-22,1,precautionary,suspected,partial,finance,0,"cut access to its website and apps on the evening of Dec 22 after detecting ""unusual connections"""
+mercor-second-hack-2026-11,1,precautionary,confirmed,partial,ict_media,0,to temporarily pause a small subset of projects
+usa-today-claim-2026-11-26,0,none,suspected,na,ict_media,0,The company has not confirmed a breach.
+partyline-card-skimmer-campaign-2026-11-10,0,none,confirmed,na,other,0,found hidden card-skimming code on more than 300 payment pages in eight countries
+mixpanel-credential-reset-2026-11-26,0,none,confirmed,na,ict_media,0,a threat actor began exploiting a media upload endpoint on Nov 26
+university-of-arizona-cyber-incident-2026-12-24,1,precautionary,confirmed,no,education,0,removed access to systems that need a NetID and password after a cybersecurity incident
+control4-outage-2026-11-24,1,unclear,unknown,partial,ict_media,0,"cutting remote access, the mobile app and cloud features (intercom, voice assistants)"
+easydns-data-breach-2026-11-25,0,none,confirmed,na,ict_media,0,"attackers got in through an internal monitoring system on Nov 25, copied customer database tables"
+greek-ministries-email-hack-2026-11-30,0,none,confirmed,na,public,0,Greece is investigating a breach of the email systems of its Foreign and Justice ministries.
+centro-poliklinika-vilnius-data-breach-2026-12-16,1,precautionary,confirmed,unknown,health,0,the affected server was isolated
+lexington-ky-network-disruption-2026-12-14,1,precautionary,confirmed,no,public,0,has taken some systems offline as a precaution; city email was affected
+csg-forte-payment-outage-2026-12-17,1,unclear,confirmed,partial,finance,0,26 of the 30 components on its status page were degraded
+dronetag-cyberattack-2026-11-23,1,precautionary,confirmed,no,manufacturing,0,took its cloud platform offline on Nov 27
+agco-ptx-cyberattack-2026-11-15,1,unclear,confirmed,no,manufacturing,1,Some PTx facilities are temporarily unavailable and its ability to fill certain PTx orders has been affected
+orlen-cyberattack-2026-12-17,1,mixed,confirmed,partial,energy_utilities,0,its Płock refinery was disconnected from IT systems but kept running
+myhome-ie-data-breach-2026-12-26,1,precautionary,confirmed,no,ict_media,0,was taken offline on Dec 27 after a cyberattack
+native-instruments-customer-data-breach-2026-12-01,0,none,confirmed,na,manufacturing,0,"accounts, products, licences and billing are unaffected"
+digicert-shopping-cart-skimmer-2026-12-22,0,none,confirmed,na,ict_media,0,it does not report any effect on DigiCert's certificate systems
+athene-data-breach-2026-12-09,1,precautionary,confirmed,unknown,finance,0,It took some systems offline as a precaution
+handala-us-jails-hack-2026-11-16,0,none,confirmed,na,public,0,used inmate tablets to display bomb threats
+resy-outage-2026-12-16,1,precautionary,suspected,full,ict_media,0,"after it detected ""suspicious activity"" and took systems offline"
+bankid-sweden-ddos-attack-2026-12-24,1,mixed,confirmed,full,ict_media,0,"The company blocked traffic by location to keep the service running, which left users outside Sweden struggling to log in."
+kelag-customer-data-breach-2026-12-20,1,precautionary,confirmed,full,energy_utilities,0,Customer portals were briefly taken offline and are available again.
+issep-wallonia-cyberattack-2026-12-15,1,forced,confirmed,no,public,0,confirmed a cyberattack on Dec 15 that took down its website and email
+ticketmaster-2026-11-20,1,unclear,unknown,full,other,0,"Ticketmaster's website and app went down on Friday evening, Nov 20, and mobile tickets would not display"
+goodwill-columbia-willamette-outage-2026-12-06,1,forced,unknown,unknown,retail,0,technical problems found shortly before opening took down cash registers at 55 stores
+fr-fridge-hack-2026-10-11,1,forced,confirmed,unknown,retail,0,attackers remotely pushed supermarket refrigeration controllers to extreme temperatures
+czech-citizen-portal-cyberattack-2026-11-29,1,precautionary,confirmed,full,public,0,"took the Portál občana, the country's main online portal for government services, offline"
+advancedmd-outage-2026-12-16,1,precautionary,confirmed,partial,ict_media,0,"the outage came from its decision to shut down, ""not the intrusion itself."""
+springer-nature-cybersecurity-incident-2026-12-24,1,precautionary,confirmed,no,ict_media,0,says it is investigating a cybersecurity incident and has suspended some of its systems
+eu-entity-theft-2026-11-01,0,none,suspected,na,finance,0,had more than $106 million in USDC and USDT drained from accounts at several centralized exchanges
+lausanne-city-cyberattack-2026-12-27,1,unclear,confirmed,no,public,0,"The city website is offline, and Vélobox bike storage units cannot be opened"
+pointclickcare-security-incident-2026-12-25,1,precautionary,confirmed,partial,ict_media,0,taken the platform offline as a precaution
+ocfa-website-unauthorized-activity-2026-12-08,1,precautionary,confirmed,unknown,public,0,"The site was replaced with a backup ""under maintenance"" page."
+vicksburg-ransomware-2026-10-01,1,precautionary,confirmed,no,public,0,Vicksburg temporarily shut down its city computer systems after a ransomware attack
+visilab-customer-data-breach-2026-12-14,0,none,confirmed,na,retail,0,someone gained unauthorised access to its website systems and to some customer data
+clinique-bizet-cyberattack-2026-12-07,1,forced,suspected,unknown,health,0,was hit by a cyberattack overnight on Dec 6–7 that took down all the software used by its caregivers
+liberty-mutual-vendor-breach-2026-12-04,0,none,confirmed,na,finance,0,its own systems saw no operational impact
+eurocontrol-us-suspension-2026-11-13,1,forced,noncyber,unknown,transport,0,Eurocontrol suspended all departures from its member states to US airports at the FAA's request
+moneris-data-breach-outage-2026-12-14,1,precautionary,confirmed,unknown,finance,0,took some systems down as a precaution
+cia-odni-artex-2026-11-24,0,none,suspected,na,public,0,ODNI said no critical capabilities or classified systems were disrupted.
+pcloud-pass-breach-2026-11-27,0,none,confirmed,na,ict_media,0,attackers accessed user email addresses and fully encrypted Pass data
+lg-energy-solution-cyberattack-2026-12-06,1,precautionary,confirmed,full,manufacturing,0,"shut down its network systems, halting production at all 15 of its plants worldwide"
+dayuse-hotel-booking-data-breach-2026-12-26,0,none,confirmed,na,other,0,someone gained access to its booking management tool and took a small part of the data
+poland-pzh-cyber-incident-2026-11-30,1,precautionary,confirmed,unknown,health,0,"As a precaution it disconnected integrations with other institutions' systems, restricting access to its own."
+canadian-blood-services-cyber-incident-2026-12-21,1,precautionary,confirmed,no,health,0,"It shut down access to a number of systems, leaving donors unable to book future appointments online."
+nvidia-inc-ransom-claim-2026-12-03,0,none,suspected,na,manufacturing,0,Nvidia has not confirmed the new claim.
+usps-cyber-incident-2026-12-19,0,none,confirmed,na,transport,0,"It says its systems ""remain available and operational"" through the holidays."
+perry-local-schools-cyber-2026-11-16,1,forced,confirmed,partial,education,0,"a cyber incident hit its communication systems and technology, including internet access"
+doj-crisis-alert-system-breach-2026-12-10,1,precautionary,confirmed,unknown,public,0,The system was taken offline.
+apexx-airline-payment-processor-breach-2026-12-03,0,none,confirmed,na,finance,0,it identified a security incident affecting part of its systems that was quickly contained
+metlife-data-breach-2026-11-18,1,precautionary,confirmed,full,finance,0,"On detection it took some systems down, for less than a day"
+gcp-london-2026-10-20,1,forced,noncyber,full,ict_media,0,A power failure in one data-centre zone of Google Cloud's London region
+vaudoise-insurance-ai-data-theft-2026-12-10,0,none,confirmed,na,finance,0,criminals used AI agents to steal personal data through an application connected to its systems
+vermont-valcour-security-incident-2026-11-17,1,precautionary,suspected,partial,public,1,"Vermont took Valcour, the records-management and dispatch system used by most of its police and emergency responders, offline"
+silver-creek-school-corporation-cyber-incident-2026-12-14,1,unclear,confirmed,unknown,education,0,"held an asynchronous eLearning day for all schools on Monday, Dec 14"
+lifestance-health-data-breach-2026-12-02,0,none,confirmed,na,health,0,an unauthorized party accessed certain data through a third-party marketing vendor
+french-border-control-it-outage-2026-12-23,1,forced,unknown,full,public,0,Automated passport gates failed at Paris Charles de Gaulle and Orly airports
+nemesiis-ai-us-government-servers-2026-12-09,0,none,confirmed,na,public,0,plant working web shells on 81 US government servers
+bomb-hoaxes-2026-11-03,1,forced,noncyber,unknown,transport,0,seven planes across Europe were searched or diverted after hoax bomb alerts
+wolters-kluwer-ransomware-claim-2026-11-27,0,none,suspected,na,ict_media,0,Wolters Kluwer said it was investigating a potential cyber incident and that its operations were running.
+worthington-schools-network-disruption-2026-12-10,1,unclear,suspected,no,education,0,The disruption affects internet service and phones; teachers and staff have limited email access
+roche-inception-data-claim-2026-12-03,0,none,suspected,na,manufacturing,0,the supply of medicines and diagnostics continues
+eurostar-supplier-app-data-breach-2026-12-17,0,none,confirmed,na,transport,0,It says its core internal systems were not involved
+dhl-unauthorized-data-access-2026-12-10,0,none,confirmed,na,transport,0,DHL says operations and services were not affected
+nebraska-education-grants-system-outage-2026-12-14,1,forced,unknown,full,public,0,The department blamed a network disruption at its vendor.
+au10tix-coinbase-data-breach-2026-11-25,0,none,confirmed,na,ict_media,0,it detected unauthorized access on Nov 25 that began through a legitimate verification process
+delta-weight-balance-2026-11-22,1,forced,noncyber,full,transport,0,Delta's automated weight-and-balance system — which calculates departing aircraft load — failed.
+jogos-santa-casa-lottery-cyberattack-2026-12-10,1,forced,confirmed,full,other,0,was hit by a cyberattack on Dec 10 that took its website and app offline
+pymilvus-pypi-compromise-2026-12-22,0,none,confirmed,na,ict_media,0,Attackers used the Milvus project's own release system to publish a malicious version of pymilvus
+rsa-alabama-cyberattack-2026-11-30,1,precautionary,confirmed,no,public,0,took its Member Online Services portal offline after detecting an attempted cyberattack
+bank-of-valletta-data-breach-2026-12-27,1,precautionary,suspected,no,finance,0,Bank of Valletta suspended internet and mobile banking on the night of Dec 27
+spain-tax-agency-modelo-289-data-exposure-2026-12-04,1,precautionary,confirmed,no,public,0,AEAT blocked the access and closed the form.
+east-greenwich-ransomware-2026-11-25,1,forced,confirmed,partial,public,0,"It disrupted payroll, permitting portals and public-safety communications"
+interdiscount-customer-data-breach-2026-12-21,1,unclear,confirmed,full,retail,0,"The online shop had brief, minor restrictions that have been lifted."
+shawnee-oklahoma-ransomware-2026-12-28,0,none,confirmed,na,public,0,"water, wastewater and emergency services remain operational"
+vapor-panda-artex-campaign-2026-10-29,0,none,confirmed,na,other,0,to target about 290 organisations in almost 60 countries and territories
+arkea-heist-2026-11-04,0,none,confirmed,na,finance,1,attackers reached the bank's own account through a compromised third-party service provider
+signpost-belgium-cyberattack-2026-12-21,1,precautionary,confirmed,no,ict_media,0,detected a security incident on the evening of Dec 21 and took its systems offline
+boots-online-doctor-data-breach-2026-12-11,1,precautionary,confirmed,full,retail,0,"It shut the site down, investigated with external experts and restored it with extra protections"
+voya-advisor-portal-breach-2026-10-29,0,none,confirmed,na,finance,0,customer funds stayed secure and operations were not disrupted
+customers-bank-payments-disruption-2026-12-08,1,unclear,suspected,unknown,finance,0,Wire and ACH transfers were delayed from around Dec 8 for clients
+france-cadastre-dgfip-cyberattack-2026-12-23,1,precautionary,confirmed,no,public,0,It stopped the data theft and closed the site on the afternoon of Dec 24.
+workday-outage-2026-11-13,1,forced,noncyber,partial,ict_media,0,leaving data 'in an inconsistent state'. Most customers were restored by late morning Saturday.
+united-outage-2026-11-16,1,forced,noncyber,unknown,transport,0,"A companywide web-based outage on Monday, Nov 16 just before 5 p.m. ET knocked out several pilot-facing applications"
+sault-ste-marie-ransomware-2026-12-21,0,none,confirmed,na,public,0,"The city says the server sat outside its core network, which is still running."
+navient-redwire-loan-data-claim-2026-12-24,0,none,suspected,na,finance,0,Reuters could not verify the data.
+ec-ai-cyberattack-2026-10-22,1,precautionary,confirmed,partial,public,0,The Commission temporarily took down several applications
+teagasc-cyber-incident-2026-12-10,1,precautionary,confirmed,no,public,0,took some internet-facing systems offline on Dec 10 after its monitoring flagged unusual activity
+usda-farm-payments-2026-11-16,1,precautionary,confirmed,unknown,public,0,"reset database passwords across all environments and restarted dependent applications, disrupting Farm Service Agency loan software"
+clickdimensions-app-secrets-attack-2026-12-18,1,precautionary,suspected,no,ict_media,0,took its platform offline on Dec 21 while it investigates unusual activity
+hoag-hospital-data-breach-2026-10-08,0,none,confirmed,na,health,0,says it detected suspicious activity on its network on Oct 8
+hhaexchange-outage-2026-12-09,1,precautionary,suspected,full,ict_media,0,"took its platform offline on Dec 9 after ""unusual server activity consistent with NemesIIS"""
+france-press-card-commission-leak-2026-12-21,1,precautionary,suspected,no,other,0,has put its website into maintenance mode
+antai-amendes-gouv-fines-site-cyberattack-2026-12-24,1,precautionary,suspected,no,public,0,France suspended online payment of traffic fines on amendes.gouv.fr late on Dec 24
+nexi-payment-card-data-breach-2026-12-10,0,none,confirmed,na,finance,0,"hackers stole payment transaction data, including card details"
+renfe-customer-data-breach-2026-12-11,0,none,confirmed,na,transport,0,attackers stole data belonging to registered users of its website

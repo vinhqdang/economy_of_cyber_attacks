@@ -1,0 +1,173 @@
+{
+  "n_events": 412,
+  "agreement": {
+    "disruption": {
+      "agreement": 0.981,
+      "kappa": 0.959
+    },
+    "stop_type": {
+      "agreement": 0.898,
+      "kappa": 0.851
+    },
+    "cyber_status": {
+      "agreement": 0.932,
+      "kappa": 0.842
+    },
+    "restored": {
+      "agreement": 0.883,
+      "kappa": 0.847
+    },
+    "sector": {
+      "agreement": 0.949,
+      "kappa": 0.94
+    },
+    "loss_stated": {
+      "agreement": 0.99,
+      "kappa": 0.828
+    },
+    "stop_type_if_both_say_disrupted": {
+      "agreement": 0.866,
+      "kappa": 0.758
+    }
+  },
+  "raw_counts_per_pass": {
+    "a": {
+      "self_initiated": 155,
+      "none": 154,
+      "forced": 58,
+      "unclear": 31,
+      "mixed": 14
+    },
+    "b": {
+      "self_initiated": 162,
+      "none": 156,
+      "forced": 54,
+      "unclear": 32,
+      "mixed": 8
+    }
+  },
+  "disagreements_adjudicated": 42,
+  "disrupted": 254,
+  "disrupted_excluding_noncyber": 223,
+  "stop_type": {
+    "self_initiated": 141,
+    "unclear": 47,
+    "forced": 27,
+    "mixed": 8
+  },
+  "share_self_initiated_pct": {
+    "low: self-initiated only": 63.2,
+    "high: plus mixed and unclear": 87.9,
+    "among cases with a stated type": 80.1,
+    "confirmed attacks only": 64.9,
+    "confirmed or suspected attacks": 67.5
+  },
+  "by_month": {
+    "2026-10": {
+      "forced": 2,
+      "mixed": 0,
+      "self_initiated": 6,
+      "unclear": 2
+    },
+    "2026-11": {
+      "forced": 8,
+      "mixed": 3,
+      "self_initiated": 36,
+      "unclear": 12
+    },
+    "2026-12": {
+      "forced": 17,
+      "mixed": 5,
+      "self_initiated": 99,
+      "unclear": 33
+    }
+  },
+  "by_sector": {
+    "education": {
+      "forced": 3,
+      "mixed": 2,
+      "self_initiated": 14,
+      "unclear": 4
+    },
+    "energy_utilities": {
+      "forced": 0,
+      "mixed": 1,
+      "self_initiated": 8,
+      "unclear": 2
+    },
+    "finance": {
+      "forced": 1,
+      "mixed": 1,
+      "self_initiated": 18,
+      "unclear": 9
+    },
+    "health": {
+      "forced": 5,
+      "mixed": 0,
+      "self_initiated": 5,
+      "unclear": 2
+    },
+    "ict_media": {
+      "forced": 1,
+      "mixed": 2,
+      "self_initiated": 35,
+      "unclear": 10
+    },
+    "manufacturing": {
+      "forced": 0,
+      "mixed": 0,
+      "self_initiated": 6,
+      "unclear": 1
+    },
+    "other": {
+      "forced": 1,
+      "mixed": 0,
+      "self_initiated": 5,
+      "unclear": 2
+    },
+    "public": {
+      "forced": 11,
+      "mixed": 2,
+      "self_initiated": 42,
+      "unclear": 14
+    },
+    "retail": {
+      "forced": 3,
+      "mixed": 0,
+      "self_initiated": 8,
+      "unclear": 1
+    },
+    "transport": {
+      "forced": 2,
+      "mixed": 0,
+      "self_initiated": 0,
+      "unclear": 2
+    }
+  },
+  "cyber_status_by_stop_type": {
+    "forced": {
+      "confirmed": 20,
+      "suspected": 2,
+      "unknown": 5
+    },
+    "mixed": {
+      "confirmed": 8,
+      "suspected": 0,
+      "unknown": 0
+    },
+    "self_initiated": {
+      "confirmed": 113,
+      "suspected": 28,
+      "unknown": 0
+    },
+    "unclear": {
+      "confirmed": 33,
+      "suspected": 5,
+      "unknown": 9
+    }
+  },
+  "fully_restored": {
+    "events": 47,
+    "of_which_without_end_date": 15
+  }
+}

@@ -1,0 +1,43 @@
+id,disruption,stop_type,reason
+air-force-cloud-one-2026-11-27,1,unclear,text does not say who or what stopped the service
+verizon-911-pa-2026-11-15,1,unclear,text does not say who or what stopped the service
+west-kelowna-cyberattack-2026-12-14,1,unclear,text does not say who or what stopped the service
+state-unemployment-systems-cyberattacks-2026-12-04,1,precautionary,states took portals offline
+orlando-health-cyber-event-2026-12-21,1,precautionary,organisation chose to take systems offline
+luxembourg-cadastre-cyberattack-2026-12-20,1,unclear,text does not say who or what stopped the service
+portugal-justice-portal-defacement-2026-12-07,1,unclear,text does not say who or what stopped the service
+helan-health-insurer-cyberattack-2026-12-12,1,unclear,text does not say who or what stopped the service
+equinor-cyber-2026-11-17,1,unclear,text does not say who or what stopped the service
+carmel-catholic-cyberattack-2026-12-02,1,unclear,text does not say who or what stopped the service
+carnegie-mellon-ai-cyberattack-2026-12-18,1,precautionary,university took networks offline
+basware-e-invoicing-cyberattack-2026-12-15,1,unclear,text does not say who or what stopped the service
+tauron-customer-data-cyber-incident-2026-12-17,0,none,only a possible outage
+yodeck-digital-signage-breach-2026-12-19,1,mixed,screens failed and platform taken offline by the company
+us-cyber-command-networks-hack-2026-12-10,0,none,shutdown not linked to this breach
+sap-github-source-code-2026-11-27,1,precautionary,company reported to have restricted access and paused pipelines
+amtrak-dc-hold-2026-11-16,1,forced,track hold by local officials
+monadnock-hospital-cyber-2026-11-09,1,unclear,text does not say who or what stopped the service
+dusseldorf-airport-baggage-fault-2026-12-26,1,forced,technical fault named
+tesco-whoosh-supplier-breach-2026-12-10,0,none,orders rerouted
+miami-fedex-overrun-2026-11-25,1,forced,runway accident
+highlands-school-district-outage-2026-12-03,1,forced,encryption reported
+aj-bell-cyberattack-2026-12-11,1,unclear,text does not say who or what stopped the service
+vodafoneziggo-frontwave-breach-2026-12-16,1,unclear,text does not say who or what stopped the service
+rocky-view-county-cybersecurity-incident-2026-12-13,1,unclear,text does not say who or what stopped the service
+walletconnect-data-breach-2026-12-21,0,none,outage not linked
+edoc-innovations-credit-unions-2026-12-09,1,precautionary,servers taken offline by the client operator
+mixpanel-credential-reset-2026-11-26,0,none,credential reset only
+centro-poliklinika-vilnius-data-breach-2026-12-16,0,none,"isolated server, no service effect stated"
+csg-forte-payment-outage-2026-12-17,1,unclear,text does not say who or what stopped the service
+agco-ptx-cyberattack-2026-11-15,1,unclear,text does not say who or what stopped the service
+myhome-ie-data-breach-2026-12-26,1,unclear,text does not say who or what stopped the service
+handala-us-jails-hack-2026-11-16,0,none,"messages displayed, no outage stated"
+kelag-customer-data-breach-2026-12-20,1,unclear,text does not say who or what stopped the service
+lausanne-city-cyberattack-2026-12-27,1,unclear,text does not say who or what stopped the service
+eurocontrol-us-suspension-2026-11-13,1,forced,telecom failure
+perry-local-schools-cyber-2026-11-16,1,forced,incident hit the systems
+doj-crisis-alert-system-breach-2026-12-10,1,unclear,text does not say who or what stopped the service
+silver-creek-school-corporation-cyber-incident-2026-12-14,1,unclear,text does not say who or what stopped the service
+bomb-hoaxes-2026-11-03,1,forced,external threats
+jogos-santa-casa-lottery-cyberattack-2026-12-10,1,forced,text says the attack took the site offline
+customers-bank-payments-disruption-2026-12-08,1,unclear,text does not say who or what stopped the service
