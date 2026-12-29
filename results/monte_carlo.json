@@ -1,0 +1,246 @@
+{
+  "settings": {
+    "reps_per_scenario": 1000,
+    "T": 3,
+    "N": 25,
+    "n_obs": 75,
+    "true_params": {
+      "a": -1.3793,
+      "alpha": 0.78,
+      "beta": 0.125,
+      "gamma": 0.36,
+      "deltas": 0.0,
+      "sd_e_total": 0.24
+    },
+    "persistent_share_country_variance": 0.9,
+    "logC_noise_sd": 0.3,
+    "growth_per_semester": 0.01,
+    "K_multiplier": 12,
+    "starts_u": [
+      0.0,
+      0.3,
+      0.8,
+      -0.5,
+      0.95
+    ],
+    "u_range": [
+      -20.0,
+      0.999999
+    ],
+    "critical_value": 1.959963984540054,
+    "seed": 20260101,
+    "wb_years_used": {
+      "gfcf_year_used": {
+        "AUS": 2023,
+        "AUT": 2023,
+        "BEL": 2023,
+        "BRA": 2023,
+        "CAN": 2023,
+        "CHL": 2023,
+        "CRI": 2023,
+        "FRA": 2023,
+        "DEU": 2023,
+        "IND": 2023,
+        "IRL": 2023,
+        "ITA": 2023,
+        "JPN": 2023,
+        "KOR": 2023,
+        "MEX": 2023,
+        "NLD": 2023,
+        "NOR": 2023,
+        "PER": 2023,
+        "PRT": 2023,
+        "ESP": 2023,
+        "SWE": 2023,
+        "CHE": 2023,
+        "TUR": 2023,
+        "GBR": 2023,
+        "USA": 2023
+      },
+      "internet_users_year_used": {
+        "AUS": 2023,
+        "AUT": 2023,
+        "BEL": 2023,
+        "BRA": 2023,
+        "CAN": 2023,
+        "CHL": 2023,
+        "CRI": 2023,
+        "FRA": 2023,
+        "DEU": 2023,
+        "IND": 2023,
+        "IRL": 2023,
+        "ITA": 2023,
+        "JPN": 2023,
+        "KOR": 2023,
+        "MEX": 2023,
+        "NLD": 2023,
+        "NOR": 2023,
+        "PER": 2023,
+        "PRT": 2023,
+        "ESP": 2023,
+        "SWE": 2023,
+        "CHE": 2023,
+        "TUR": 2023,
+        "GBR": 2023,
+        "USA": 2023
+      }
+    },
+    "assumptions": [
+      "C = Table 5 frequency times lognormal noise (sd 0.3 on log)",
+      "K = GFCF x 12 proxy",
+      "BB = internet users % proxy",
+      "employment used for L"
+    ]
+  },
+  "validation": {
+    "recovery_dL_only_u0.3_sd1e-7": {
+      "true_u": 0.3,
+      "est_u": 0.3000002848969897,
+      "abs_error": 2.8489698972178346e-07,
+      "pass_1e-5": true
+    },
+    "recovery_full_u_0.2_0.3_-0.4_sd1e-7": {
+      "true_u": {
+        "K": 0.2,
+        "L": 0.3,
+        "BB": -0.4
+      },
+      "est_u": {
+        "K": 0.1999999307788594,
+        "L": 0.29999975390447836,
+        "BB": -0.4000007203031412
+      },
+      "max_abs_error": 7.203031411884275e-07,
+      "pass_1e-5": true
+    },
+    "jacobian_max_rel_error_vs_finite_diff": 3.7787794421317855e-09,
+    "power_dL_u0.3_restricted_HC1_200reps": 0.295
+  },
+  "leave_one_out": {
+    "corr_own_C_vs_LOO_mean_one_period_raw": -1.0,
+    "corr_own_C_vs_LOO_mean_pooled_periods_raw": -0.45043311493678084,
+    "corr_after_removing_period_means_one_period": -1.0,
+    "corr_after_removing_period_means_pooled": -0.9999999999999994,
+    "corr_real_table5_frequencies_vs_LOO_mean": -1.0,
+    "note": "Within one period the LOO mean is (S - C_i)/(N-1) with S the period total, a constant, so the correlation is -1 by construction. Pooled over periods the period totals differ, so the pooled raw correlation is not -1; removing period means restores -1."
+  },
+  "monte_carlo": {
+    "iid": {
+      "full_model_dK_dL_dBB": {
+        "n_reps": 1000,
+        "n_failed_all_starts": 0,
+        "n_no_start_converged": 0,
+        "n_any_se_nan": 0,
+        "dK": {
+          "reject_rate_5pct_HC1": 0.152,
+          "share_positive_and_significant_HC1": 0.123,
+          "share_u_within_1pct_of_upper_bound": 0.0,
+          "share_u_at_lower_limit": 0.0,
+          "median_abs_delta_absolute_units": 1118537.1210894743,
+          "median_abs_u_bound_units": 0.24848112316912363,
+          "median_feasibility_bound_absolute": 4593723.706635717,
+          "se_nan_reps": 0
+        },
+        "dL": {
+          "reject_rate_5pct_HC1": 0.25,
+          "share_positive_and_significant_HC1": 0.25,
+          "share_u_within_1pct_of_upper_bound": 0.109,
+          "share_u_at_lower_limit": 0.058,
+          "median_abs_delta_absolute_units": 0.04889976179078827,
+          "median_abs_u_bound_units": 0.9355743779616257,
+          "median_feasibility_bound_absolute": 0.05545613555094907,
+          "se_nan_reps": 0
+        },
+        "dBB": {
+          "reject_rate_5pct_HC1": 0.178,
+          "share_positive_and_significant_HC1": 0.178,
+          "share_u_within_1pct_of_upper_bound": 0.131,
+          "share_u_at_lower_limit": 0.092,
+          "median_abs_delta_absolute_units": 2.4535676782257326e-05,
+          "median_abs_u_bound_units": 0.414786622189358,
+          "median_feasibility_bound_absolute": 5.9966644021057784e-05,
+          "se_nan_reps": 0
+        }
+      },
+      "restricted_dL_only": {
+        "n_reps": 1000,
+        "n_failed_all_starts": 0,
+        "n_no_start_converged": 0,
+        "n_any_se_nan": 0,
+        "dL": {
+          "reject_rate_5pct_HC1": 0.217,
+          "share_positive_and_significant_HC1": 0.217,
+          "share_u_within_1pct_of_upper_bound": 0.078,
+          "share_u_at_lower_limit": 0.053,
+          "median_abs_delta_absolute_units": 0.042321341573567796,
+          "median_abs_u_bound_units": 0.8241362942495277,
+          "median_feasibility_bound_absolute": 0.05545613555094907,
+          "se_nan_reps": 0
+        }
+      }
+    },
+    "persistent": {
+      "full_model_dK_dL_dBB": {
+        "n_reps": 1000,
+        "n_failed_all_starts": 0,
+        "n_no_start_converged": 0,
+        "n_any_se_nan": 0,
+        "dK": {
+          "reject_rate_5pct_HC1": 0.429,
+          "share_positive_and_significant_HC1": 0.28,
+          "share_u_within_1pct_of_upper_bound": 0.0,
+          "share_u_at_lower_limit": 0.0,
+          "median_abs_delta_absolute_units": 1594902.5603836286,
+          "median_abs_u_bound_units": 0.35976689458169003,
+          "median_feasibility_bound_absolute": 4539765.061239487,
+          "se_nan_reps": 0,
+          "reject_rate_5pct_cluster_by_country": 0.275,
+          "share_positive_and_significant_cluster": 0.209
+        },
+        "dL": {
+          "reject_rate_5pct_HC1": 0.294,
+          "share_positive_and_significant_HC1": 0.277,
+          "share_u_within_1pct_of_upper_bound": 0.095,
+          "share_u_at_lower_limit": 0.093,
+          "median_abs_delta_absolute_units": 0.05130560866521153,
+          "median_abs_u_bound_units": 0.9683814321456246,
+          "median_feasibility_bound_absolute": 0.05575226948678583,
+          "se_nan_reps": 0,
+          "reject_rate_5pct_cluster_by_country": 0.246,
+          "share_positive_and_significant_cluster": 0.246
+        },
+        "dBB": {
+          "reject_rate_5pct_HC1": 0.249,
+          "share_positive_and_significant_HC1": 0.24,
+          "share_u_within_1pct_of_upper_bound": 0.012,
+          "share_u_at_lower_limit": 0.105,
+          "median_abs_delta_absolute_units": 2.6194412967745284e-05,
+          "median_abs_u_bound_units": 0.43736262258197756,
+          "median_feasibility_bound_absolute": 5.9820430074313625e-05,
+          "se_nan_reps": 0,
+          "reject_rate_5pct_cluster_by_country": 0.118,
+          "share_positive_and_significant_cluster": 0.116
+        }
+      },
+      "restricted_dL_only": {
+        "n_reps": 1000,
+        "n_failed_all_starts": 0,
+        "n_no_start_converged": 0,
+        "n_any_se_nan": 0,
+        "dL": {
+          "reject_rate_5pct_HC1": 0.28,
+          "share_positive_and_significant_HC1": 0.279,
+          "share_u_within_1pct_of_upper_bound": 0.096,
+          "share_u_at_lower_limit": 0.104,
+          "median_abs_delta_absolute_units": 0.04781112660032198,
+          "median_abs_u_bound_units": 0.8986981626032857,
+          "median_feasibility_bound_absolute": 0.05575226948678583,
+          "se_nan_reps": 0,
+          "reject_rate_5pct_cluster_by_country": 0.246,
+          "share_positive_and_significant_cluster": 0.246
+        }
+      }
+    }
+  },
+  "runtime_seconds": 35.6
+}

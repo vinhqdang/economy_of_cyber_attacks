@@ -1,0 +1,94 @@
+{
+  "raw_records_and_cleaning": {
+    "raw_records": 34124,
+    "duplicates_dropped": 0,
+    "unparseable_attackdate": 0,
+    "attackdate_after_discovered_by_over_1_day": 100,
+    "file_month_equals_attack_month_share": 0.975,
+    "records_after_cutoff": 0,
+    "max_attackdate": "2026-12-29 00:25:17.793962"
+  },
+  "comparisons": {
+    "Q4 2026 (1 Oct - 29 Dec, Dec partial)": {
+      "start": "2026-10-01",
+      "end": "2026-12-29",
+      "days": 90,
+      "victims_total": 3883,
+      "victims_incumbent": 1935,
+      "per_day_total": 43.14,
+      "per_day_incumbent": 21.5,
+      "groups_total": 146
+    },
+    "Q4 2025 (full quarter)": {
+      "start": "2025-10-01",
+      "end": "2025-12-31",
+      "days": 92,
+      "victims_total": 2285,
+      "victims_incumbent": 2026,
+      "per_day_total": 24.84,
+      "per_day_incumbent": 22.02,
+      "groups_total": 83
+    },
+    "Q3 2026 (full quarter)": {
+      "start": "2026-07-01",
+      "end": "2026-09-30",
+      "days": 92,
+      "victims_total": 2876,
+      "victims_incumbent": 1972,
+      "per_day_total": 31.26,
+      "per_day_incumbent": 21.43,
+      "groups_total": 118
+    },
+    "1 Oct - 29 Dec 2025": {
+      "start": "2025-10-01",
+      "end": "2025-12-29",
+      "days": 90,
+      "victims_total": 2267,
+      "victims_incumbent": 2009,
+      "per_day_total": 25.19,
+      "per_day_incumbent": 22.32,
+      "groups_total": 82
+    },
+    "1 Oct - 29 Dec 2026": {
+      "start": "2026-10-01",
+      "end": "2026-12-29",
+      "days": 90,
+      "victims_total": 3883,
+      "victims_incumbent": 1935,
+      "per_day_total": 43.14,
+      "per_day_incumbent": 21.5,
+      "groups_total": 146
+    }
+  },
+  "percent_changes": {
+    "Q4 2026 vs Q4 2025 total % (count)": 69.9,
+    "Q4 2026 vs Q4 2025 incumbents % (count)": -4.5,
+    "Q4 2026 vs Q4 2025 total % (per day)": 73.7,
+    "Q4 2026 vs Q4 2025 incumbents % (per day)": -2.4,
+    "Q4 2026 vs Q3 2026 total % (count)": 35.0,
+    "Q4 2026 vs Q3 2026 incumbents % (count)": -1.9,
+    "Q4 2026 vs Q3 2026 total % (per day)": 38.0,
+    "1 Oct-29 Dec 2026 vs 2025 total % (count)": 71.3,
+    "1 Oct-29 Dec 2026 vs 2025 incumbents % (count)": -3.7
+  },
+  "power_check": {
+    "N_countries": 27,
+    "N_months_dlog": 57,
+    "months_range": [
+      "2022-02",
+      "2026-10"
+    ],
+    "countries_dropped_incomplete_IP": [],
+    "dlog_residual_sd": 0.03465,
+    "dlog_residual_sd_note": "sqrt(RSS/(NT-N-T+1)) after two-way demeaning; log points",
+    "manufacturing_victims_resid_sd_per_victim": 1.1943,
+    "manufacturing_victims_total_in_sample": 1019,
+    "placebo_permutations": 500,
+    "placebo_coef_mean": -3.3933634605502095e-05,
+    "placebo_SE_per_SD_of_victims": 0.000696368371105156,
+    "MDE_80pct_5pct_per_SD_of_victims": 0.0019498314390944366,
+    "MDE_per_additional_victim_pct_of_monthly_output": 0.16326215611778272,
+    "note": "MDE in % of the monthly manufacturing production index, log points x 100. The coefficient on the actual attack series is not computed or reported."
+  },
+  "months_available_eurostat_last": "2026-10"
+}

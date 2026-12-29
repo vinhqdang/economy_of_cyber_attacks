@@ -1,0 +1,62 @@
+{
+  "table5_checks": {
+    "sums": {
+      "frequency": 3749446,
+      "loss_usd_m": 111143,
+      "loss_pct_gdp_implied_by_sums": 0.3251,
+      "duration_mean_simple": 77.68,
+      "duration_mean_freq_weighted": 58.62
+    },
+    "differences_vs_printed": {
+      "frequency_sum_vs_printed": 0,
+      "loss_usd_m_sum_vs_printed": 3,
+      "duration_simple_mean_vs_printed_78": -0.32,
+      "duration_freq_weighted_vs_printed_78": -19.38,
+      "loss_pct_from_sums_vs_printed_0.32": 0.0051
+    }
+  },
+  "employment_definition": "employment = LF * (1 - unemployment/100), WB 2023",
+  "L_units": "thousand persons (employment)",
+  "a_table3_col_i": {
+    "dL": 0.02525,
+    "workers_lost_per_attack": 25.25,
+    "assumed_hours_per_worker_semester": 900,
+    "implied_hours_per_attack": 22725.0,
+    "kokaji_goto_it_hours_per_incident": 40.3,
+    "ratio_implied_to_kokaji": 563.9,
+    "implied_worker_equivalents_per_attack_at_40_3h": 0.0448,
+    "total_workers_lost_thousand_all_countries": 94673.5,
+    "share_of_total_employment_pct": 7.45,
+    "max_country_share_pct": 30.78,
+    "max_country": "Korea"
+  },
+  "b_table3_col_ii": {
+    "definition": "loss as % of model-fitted output; not comparable with printed % of actual GDP",
+    "median_country_pct_dL_central": 0.3367,
+    "median_country_pct_dL_minus_1SE": 0.1675,
+    "median_country_pct_dL_plus_1SE": 0.5076,
+    "max_worker_share_lost_pct": 17.19,
+    "max_worker_share_country": "Chile"
+  },
+  "c_table4_col_i_US": {
+    "dBB": 7e-05,
+    "dBB_times_US_C": 85.463,
+    "dBB_times_US_C_range_low": 79.358,
+    "dBB_times_US_C_range_high": 91.567,
+    "sample_max_MBB": 94.1,
+    "ratio_dBBC_to_max_MBB": 0.9082,
+    "headroom_MBB_minus_dBBC_at_max": 8.637,
+    "headroom_at_range_high_dBB": 2.533,
+    "dlogY_dC_via_BB_at_MBB_max": 1.633928736824555e-06,
+    "dlogY_dC_via_BB_at_MBB_max_range_low_dBB": 8.88947452678649e-07,
+    "dlogY_dC_via_BB_at_MBB_max_range_high_dBB": 5.96997394188248e-06,
+    "sign": "positive",
+    "per_1000_attacks_log_change_at_max": 0.001633928736824555,
+    "note": "BB is the sample max, not the US value (country BB not published); the derivative grows without bound as BB approaches dBB*C"
+  },
+  "lf_vs_employment_check": {
+    "india_LF_thousand": 589486.9,
+    "india_employment_thousand": 564893.5,
+    "paper_table2_L_max_thousand": 486546.2
+  }
+}
