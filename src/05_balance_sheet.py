@@ -16,7 +16,7 @@ GAINS = {                             # percentage points per year
     "OECD (2024), low": 0.25,
     "OECD (2024), high": 0.60,
     "Aghion and Bunel (2024), median": 0.68,
-    "Aghion and Bunel (2024), top of range": 1.30,
+    "Aghion and Bunel (2024), comparison with electricity": 1.30,
 }
 SECURITY_2026 = 247.5e9               # Gartner 3Q26 forecast, seen in secondary coverage only
 SECURITY_GROWTH = 0.136               # same source, current USD

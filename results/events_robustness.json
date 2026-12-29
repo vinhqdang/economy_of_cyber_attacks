@@ -1,0 +1,71 @@
+{
+  "n": 223,
+  "by_region": {
+    "canada": {
+      "forced": 0,
+      "mixed": 1,
+      "self_initiated": 12,
+      "unclear": 2
+    },
+    "europe": {
+      "forced": 12,
+      "mixed": 3,
+      "self_initiated": 52,
+      "unclear": 22
+    },
+    "global": {
+      "forced": 0,
+      "mixed": 1,
+      "self_initiated": 12,
+      "unclear": 2
+    },
+    "us": {
+      "forced": 15,
+      "mixed": 3,
+      "self_initiated": 65,
+      "unclear": 21
+    }
+  },
+  "restored": {
+    "no": 73,
+    "partial": 70,
+    "full": 47,
+    "unknown": 33
+  },
+  "ai_assisted_flag_in_source": 10,
+  "pass_a_only": {
+    "n": 223,
+    "self_initiated_pct": 68.2
+  },
+  "pass_b_only": {
+    "n": 225,
+    "self_initiated_pct": 71.1
+  },
+  "share_of_economy_shut_once_a_year_pct": {
+    "0.07%": {
+      "2 days": 25.6,
+      "5 days": 10.2,
+      "14 days": 3.6
+    },
+    "0.25%": {
+      "2 days": 91.2,
+      "5 days": 36.5,
+      "14 days": 13.0
+    },
+    "0.60%": {
+      "2 days": 219.0,
+      "5 days": 87.6,
+      "14 days": 31.3
+    },
+    "0.68%": {
+      "2 days": 248.2,
+      "5 days": 99.3,
+      "14 days": 35.5
+    },
+    "1.30%": {
+      "2 days": 474.5,
+      "5 days": 189.8,
+      "14 days": 67.8
+    }
+  }
+}

@@ -1,6 +1,6 @@
 # Research plan: the net dividend of AI under cyber attack
 
-Draft, 29 December 2026. Not yet registered.
+Draft, 29 December 2026. Not yet registered. The model, tests and power are now set out in `paper/manuscript.pdf` and `docs/preregistration.md`; where they differ from this plan, they replace it.
 
 ## 1. Question
 
@@ -17,7 +17,7 @@ Only costs that *change because of AI* belong in this sum. Cyber crime that woul
 | Uguet & Jung (2027) | Country-level production function with DDoS counts | No AI, defence or shutdown; see `results/` for the identification problems |
 | Crosignani, Macchiavelli & Silva (2023) | NotPetya losses spread to customers, about four times the direct hit | One event in 2017 |
 | Mutallimov, Etgar Itzhaki & Moore (2026) | Firm-level event study, 338 US incidents, 2014-2025 | Does not separate forced from voluntary downtime |
-| Choi (2026) | Firm chooses AI deployment and security together; better AI can mean less deployment | Theory only; shutdown is not in the abstract (full text still to be read) |
+| Choi (2026) | Firm chooses AI deployment and security together; better AI can mean less deployment | Theory only; a firm may stop using AI, but does not choose whether to stop its systems after an alarm |
 | Mosk (2026) | Early access to frontier AI helped defenders find and fix flaws | Vulnerabilities, not output |
 | OECD Economic Outlook 2026/2 | Reported to give costs of severe AI-related disruptions | Seen only in a search summary; **must be read before we claim novelty** |
 
@@ -38,7 +38,7 @@ What this suggests, with the assumption each point needs:
 2. **Shutdowns may cluster by sector and country.** This needs an extension in which similar firms face correlated risk, so that one firm's attack is news for the others.
 3. **The private choice need not be the social one, and the sign is unclear.** This needs two externalities that are not yet in the model: a shutdown hurts customers (too many shutdowns), and running while infected exposes others (too few).
 
-Next step: write the model with an explicit alarm distribution and both externalities, and prove or drop each point.
+The manuscript proves these points with an explicit alarm distribution and both externalities.
 
 ## 4. Data
 
@@ -69,7 +69,7 @@ Break-even arithmetic from `src/05_balance_sheet.py`, not an estimate:
 
 - The yearly AI gain runs from 0.07% to 1.3% of output, depending on the study. That equals **0.26 to 4.75 days of output**.
 - The 2026 increase in security spending is about 0.025% of world GDP, if the secondary report of Gartner's forecast is right. Not all of it is due to AI.
-- The Jaguar Land Rover (JLR) stoppage took 0.17 points off UK GDP in one month. That is about 0.014% of a year's UK GDP, or USD 570 million, if nothing was made up later.
+- UK motor vehicle production, hit hardest by the Jaguar Land Rover (JLR) stoppage, took 0.17 points off GDP in one month. We use it as a proxy for JLR. That is about 0.014% of a year's UK GDP, or USD 570 million, if nothing was made up later.
 - **One economy:** after the security increase, about **3 shocks a year** as large relative to that economy as JLR was to the UK would cancel the lowest estimate of the gain. The highest estimate would take about 90.
 - **Whole world:** the same comparison in dollars needs about **90 JLR-size events a year** at the low end and about 2,700 at the high end.
 

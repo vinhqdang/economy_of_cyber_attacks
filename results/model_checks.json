@@ -1,0 +1,35 @@
+{
+  "parameter_draws": 400,
+  "draws_passing": {
+    "P1_total_increasing": 400,
+    "P1_clean_rate_increasing": 400,
+    "P2_false_single_peak": 400,
+    "P2_peak_condition": 400,
+    "P3_false_share_decreasing": 400,
+    "P5_loss_increasing_concave_capped": 400,
+    "P5_envelope": 400,
+    "brute_force_matches_rule": 400,
+    "P4_limits": 400,
+    "C1_contagion": 400,
+    "P6_dividend": 400,
+    "P7_social_cutoff_and_tax": 400
+  },
+  "P4_limits_c_over_l_0.2": {
+    "p=0.1": {
+      "mu=0.01": 0.0,
+      "mu=0.5": 0.0361,
+      "mu=1": 0.1232,
+      "mu=2": 0.1443,
+      "mu=4": 0.1088,
+      "mu=20": 0.1
+    },
+    "p=0.4": {
+      "mu=0.01": 1.0,
+      "mu=0.5": 0.9685,
+      "mu=1": 0.7831,
+      "mu=2": 0.5559,
+      "mu=4": 0.4188,
+      "mu=20": 0.4
+    }
+  }
+}

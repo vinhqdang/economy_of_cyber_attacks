@@ -1,7 +1,10 @@
 # Economy of cyber attacks
 
 Work in progress: **how much of the productivity gain from AI survives attack losses, extra defence spending and self-imposed shutdowns?**
-See `docs/research_plan.md`.
+
+- Manuscript: `paper/manuscript.pdf` (source `paper/manuscript.tex`)
+- Pre-registration draft, not yet registered: `docs/preregistration.md`
+- Research plan: `docs/research_plan.md`
 
 The repository also holds an audit of Uguet & Jung (2027), "The economic impact of cyberattacks"
 (Journal of Digital Economy 6, 69-79, https://doi.org/10.1016/j.jdec.2026.07.001), which motivated the study.
@@ -14,8 +17,12 @@ The repository also holds an audit of Uguet & Jung (2027), "The economic impact 
 | `src/04_sec_filings.py` | Quarterly SEC filings that mention a cybersecurity incident |
 | `src/05_balance_sheet.py` | Break-even arithmetic: AI gains against cyber costs |
 | `src/06_events.py` | Disruption events, Oct-Dec 2026: agreement between coding passes and who stopped the system |
+| `src/07_model_checks.py` | Numerical checks of the propositions in the manuscript, and the model figure |
+| `src/08_power.py` | Power of the planned tests (downloads SEC revenue data, no effects estimated) |
+| `src/09_paper_figures.py` | Sector figure and robustness numbers for the manuscript |
 
 Run: `pip install -r requirements.txt`, then each script from the repository root. Outputs go to `data/` and `results/`.
+Paper: in `paper/`, run `pdflatex manuscript`, `bibtex manuscript`, then `pdflatex manuscript` twice.
 
 ## Limits to keep in mind
 

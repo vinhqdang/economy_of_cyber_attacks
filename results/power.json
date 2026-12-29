@@ -1,0 +1,183 @@
+{
+  "part_a_binomial": {
+    "0.55": {
+      "n_for_80pct": {
+        "n": 620,
+        "critical_k": 331,
+        "power": 0.8018
+      },
+      "n_for_90pct": {
+        "n": 866,
+        "critical_k": 458,
+        "power": 0.9003
+      }
+    },
+    "0.6": {
+      "n_for_80pct": {
+        "n": 158,
+        "critical_k": 90,
+        "power": 0.8057
+      },
+      "n_for_90pct": {
+        "n": 213,
+        "critical_k": 119,
+        "power": 0.9028
+      }
+    },
+    "0.63": {
+      "n_for_80pct": {
+        "n": 93,
+        "critical_k": 55,
+        "power": 0.8107
+      },
+      "n_for_90pct": {
+        "n": 128,
+        "critical_k": 74,
+        "power": 0.9036
+      }
+    }
+  },
+  "part_b_listed_revenue": {
+    "matching_scope": "firms reporting revenue in XBRL frames CY2023Q3-CY2025Q3 (entityName index); company_tickers.json not used (403 from www.sec.gov)",
+    "candidate_events": 209,
+    "candidate_stop_type_counts": {
+      "self_initiated": 141,
+      "unclear": 38,
+      "forced": 22,
+      "mixed": 8
+    },
+    "exact_matches": 5,
+    "matched_stop_type_counts": {
+      "self_initiated": 4,
+      "unclear": 1
+    },
+    "near_miss_for_review": [
+      {
+        "id": "fortra-cobalt-strike-cyberattack-2026-11-30",
+        "organisation": "Fortra",
+        "stop_type": "self_initiated",
+        "sec_title": "FORTREA HOLDINGS INC.",
+        "cik": 1965040,
+        "similarity": 0.923
+      }
+    ],
+    "noise": {
+      "universe_n_rev_ge_50m": 2160,
+      "raw_growth_sd": 0.305634061104703,
+      "raw_growth_iqr_over_1349": 0.11495468387768991,
+      "residual_n": 2036,
+      "residual_slope_on_lag": 0.0738535642873688,
+      "residual_sd": 0.28830522807644987,
+      "residual_sd_winsor_1_99": 0.18930003384194746,
+      "residual_iqr_over_1349": 0.10551535116510877,
+      "tag_counts": {
+        "RevenueFromContractWithCustomerExcludingAssessedTax": 1541,
+        "Revenues": 619
+      }
+    },
+    "mde_2p8_sd_over_sqrt_n": {
+      "residual_sd": {
+        "5": 0.36102,
+        "25": 0.16145,
+        "50": 0.11416,
+        "100": 0.08073,
+        "200": 0.05708
+      },
+      "residual_sd_winsor_1_99": {
+        "5": 0.23704,
+        "25": 0.10601,
+        "50": 0.07496,
+        "100": 0.053,
+        "200": 0.03748
+      },
+      "residual_iqr_over_1349": {
+        "5": 0.13213,
+        "25": 0.05909,
+        "50": 0.04178,
+        "100": 0.02954,
+        "200": 0.02089
+      }
+    }
+  },
+  "part_c_h3_simulation": {
+    "usable_cells": 11,
+    "expected_outcomes": 87.4,
+    "reps": 2000,
+    "permutations": 499,
+    "note": "rate_ratio_1.0 is the size of the test and should be close to 0.05",
+    "power": {
+      "cells_x1": {
+        "rate_ratio_1.0": {
+          "rejects": 0.051,
+          "mean_outcomes": 87.3
+        },
+        "rate_ratio_1.25": {
+          "rejects": 0.252,
+          "mean_outcomes": 88.4
+        },
+        "rate_ratio_1.5": {
+          "rejects": 0.6,
+          "mean_outcomes": 90.4
+        },
+        "rate_ratio_2.0": {
+          "rejects": 0.972,
+          "mean_outcomes": 96.5
+        },
+        "rate_ratio_3.0": {
+          "rejects": 1.0,
+          "mean_outcomes": 110.9
+        }
+      },
+      "cells_x3": {
+        "rate_ratio_1.0": {
+          "rejects": 0.061,
+          "mean_outcomes": 262.4
+        },
+        "rate_ratio_1.25": {
+          "rejects": 0.62,
+          "mean_outcomes": 264.6
+        },
+        "rate_ratio_1.5": {
+          "rejects": 0.987,
+          "mean_outcomes": 271.5
+        },
+        "rate_ratio_2.0": {
+          "rejects": 1.0,
+          "mean_outcomes": 289.7
+        },
+        "rate_ratio_3.0": {
+          "rejects": 1.0,
+          "mean_outcomes": 332.8
+        }
+      },
+      "cells_x10": {
+        "rate_ratio_1.0": {
+          "rejects": 0.062,
+          "mean_outcomes": 873.9
+        },
+        "rate_ratio_1.25": {
+          "rejects": 0.985,
+          "mean_outcomes": 882.6
+        },
+        "rate_ratio_1.5": {
+          "rejects": 1.0,
+          "mean_outcomes": 904.5
+        },
+        "rate_ratio_2.0": {
+          "rejects": 1.0,
+          "mean_outcomes": 962.9
+        },
+        "rate_ratio_3.0": {
+          "rejects": 1.0,
+          "mean_outcomes": 1107.1
+        }
+      }
+    },
+    "rate_window": {
+      "start": "2026-11-01",
+      "end": "2026-12-28",
+      "days": 58
+    }
+  },
+  "runtime_seconds": 68.7
+}

@@ -1,0 +1,6 @@
+id,organisation,cik,sec_title,stop_type,match_type
+principal-financial-cyber-incident-2026-12-02,Principal Financial Group,1126328,"PRINCIPAL FINANCIAL GROUP, INC",self_initiated,exact_organisation
+allstate-outage-2026-11-23,Allstate,899051,ALLSTATE CORP,self_initiated,exact_organisation
+prudential-outage-2026-11-19,Prudential Financial,1137774,"Prudential Financial, Inc.",self_initiated,exact_organisation
+metlife-data-breach-2026-11-18,MetLife,1099219,"MetLife, Inc.",self_initiated,exact_organisation
+quest-diagnostics-quanum-breach-2026-10-21,Quest Diagnostics,1022079,Quest Diagnostics Inc,unclear,exact_organisation
