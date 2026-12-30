@@ -22,7 +22,7 @@ TAGS = ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues"]
 QUARTERS = [f"CY{y}Q{q}" for y in range(2021, 2026) for q in range(1, 5) if (y, q) <= (2025, 3)]
 YEARS = [f"CY{y}" for y in range(2021, 2025)]
 MIN_REVENUE, CONTROLS, REPS, SEED = 50e6, 5, 4000, 20261230
-SIZES = [39, 50, 100, 200, 400]
+SIZES = [47, 50, 100, 200, 400]
 
 
 def load():

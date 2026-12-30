@@ -108,6 +108,8 @@ Possible explanations: attacks shifted to smaller or non-US organisations, firms
 
 Eurostat data end in October 2026. Hypotheses, codebook and code should be registered (for example on OSF) **before** the November figures come out. Event descriptions have already been read, so H1 is descriptive and cannot be called pre-registered. H2 outcomes have not been examined.
 
+Note, 30 December 2026: searches made to trace listed owners displayed, unasked, a few company results and share prices from before the events (for example Sony for July to September 2026 and Amazon for 2025). None from the last quarter of 2026 or later was looked up, and none was recorded or used.
+
 ## 10. Main threats
 
 - **Selection.** Trackers record what the press reports. Large, English-language and US or European cases are over-represented.

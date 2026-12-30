@@ -13,35 +13,35 @@
   ],
   "sd_of_matched_change": 0.2841,
   "smallest_detectable_fall": {
-    "39": {
-      "mde_log": 0.1252,
-      "mde_pct": 11.8,
-      "days_of_yearly_sales": 42.9,
-      "size_of_test": 0.046
-    },
-    "50": {
-      "mde_log": 0.111,
-      "mde_pct": 10.5,
-      "days_of_yearly_sales": 38.3,
-      "size_of_test": 0.049
-    },
-    "100": {
-      "mde_log": 0.0785,
-      "mde_pct": 7.5,
-      "days_of_yearly_sales": 27.6,
+    "47": {
+      "mde_log": 0.1134,
+      "mde_pct": 10.7,
+      "days_of_yearly_sales": 39.1,
       "size_of_test": 0.052
     },
+    "50": {
+      "mde_log": 0.1102,
+      "mde_pct": 10.4,
+      "days_of_yearly_sales": 38.1,
+      "size_of_test": 0.045
+    },
+    "100": {
+      "mde_log": 0.0781,
+      "mde_pct": 7.5,
+      "days_of_yearly_sales": 27.4,
+      "size_of_test": 0.054
+    },
     "200": {
-      "mde_log": 0.0554,
+      "mde_log": 0.0558,
       "mde_pct": 5.4,
-      "days_of_yearly_sales": 19.7,
-      "size_of_test": 0.046
+      "days_of_yearly_sales": 19.8,
+      "size_of_test": 0.056
     },
     "400": {
       "mde_log": 0.0394,
       "mde_pct": 3.9,
       "days_of_yearly_sales": 14.1,
-      "size_of_test": 0.048
+      "size_of_test": 0.044
     }
   },
   "larger_firms": {

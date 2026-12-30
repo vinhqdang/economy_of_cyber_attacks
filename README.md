@@ -34,7 +34,7 @@ Paper: in `paper/`, run `pdflatex manuscript`, `bibtex manuscript`, then `pdflat
 ## Data collected for the registered tests
 
 - `data/archive/`: weekly copies of the public incident list, saved by `src/11_archive_tracker.py` through GitHub Actions. They are not analysed before 31 July 2027.
-- `data/listed_parents.csv`: listed owners of the 120 organisations outside government and education whose disruption followed a confirmed or suspected attack, for H2. Eleven disruptions of unknown cause still have to be added. 39 listed firms with quarterly revenue were found for October to December 2026. Rows with `checked` = `no` have not been verified. No outcomes were looked up.
+- `data/listed_parents.csv`: listed owners of the 131 organisations outside government and education with a disruption not put down to a non-cyber cause (120 after a confirmed or suspected attack, 11 with no disclosed cause), for H2. 47 listed firms with quarterly revenue were found for October to December 2026, not counting one minority stake and one supplier-only link. Five rows with `checked` = `no` could not be verified. `unit_size` is an estimate. No results from the last quarter of 2026 or later were looked up.
 
 ## Blind human coding
 
