@@ -25,6 +25,11 @@ The repository also holds an audit of Uguet & Jung (2027), "The economic impact 
 Run: `pip install -r requirements.txt`, then each script from the repository root. Outputs go to `data/` and `results/`.
 Paper: in `paper/`, run `pdflatex manuscript`, `bibtex manuscript`, then `pdflatex manuscript` twice.
 
+## Data collected for the registered tests
+
+- `data/archive/`: weekly copies of the public incident list, saved by `src/11_archive_tracker.py` through GitHub Actions. They are not analysed before 31 July 2027.
+- `data/listed_parents.csv`: listed owners of the 120 disrupted organisations outside government and education, for H2. It is preliminary: rows with `checked` = `no` have not been verified, and no outcomes were looked up.
+
 ## Blind human coding
 
 1. Send `data/validation/coder_1.xlsx` to one coder and `coder_2.xlsx` to another. Send nothing else: this repository contains the automated codes.
