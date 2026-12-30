@@ -26,6 +26,8 @@ JLR_MONTHLY_HIT = 0.17                # ONS: motor vehicles took 0.17 pp off UK 
 JLR_ANNUAL = JLR_MONTHLY_HIT / 12     # % of one year's UK GDP; assumes one month only and no catch-up
 UK_GDP_2025 = 4.008819486937e12       # World Bank, same series
 JLR_USD = JLR_ANNUAL / 100 * UK_GDP_2025
+CMC_USD = 2.5e9                       # Cyber Monitoring Centre: GBP 1.9bn for the same event, incl. suppliers and dealers
+CMC_ANNUAL = 100 * CMC_USD / UK_GDP_2025
 
 
 def main():
@@ -40,7 +42,9 @@ def main():
                          # one economy: shocks as large, relative to that economy, as JLR was to the UK
                          same_relative_size_shocks_in_one_economy=round(left / JLR_ANNUAL, 1),
                          # whole world: events with the same dollar loss as JLR
-                         jlr_dollar_size_events_worldwide=round(left / 100 * WORLD_GDP_2025 / JLR_USD)))
+                         jlr_dollar_size_events_worldwide=round(left / 100 * WORLD_GDP_2025 / JLR_USD),
+                         one_economy_cmc_size=round(left / CMC_ANNUAL, 1),
+                         worldwide_cmc_size=round(left / 100 * WORLD_GDP_2025 / CMC_USD)))
     t = pd.DataFrame(rows)
     t.to_csv(os.path.join(ROOT, "results", "balance_sheet.csv"), index=False)
     s = dict(security_spending_pct_world_gdp=round(total, 3), security_increase_2026_pct_world_gdp=round(increment, 3),

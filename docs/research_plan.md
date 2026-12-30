@@ -20,6 +20,7 @@ Only costs that *change because of AI* belong in this sum. Cyber crime that woul
 | Choi (2026) | Firm chooses AI deployment and security together; better AI can mean less deployment | Theory only; a firm may stop using AI, but does not choose whether to stop its systems after an alarm |
 | Mosk (2026) | Early access to frontier AI helped defenders find and fix flaws | Vulnerabilities, not output |
 | OECD Economic Outlook 2026/2 (read 30 December 2026; Box 2.6, pp. 87-88, 98-99) | Projects 0.18-0.65 percentage points a year of productivity growth from AI, and quotes Eling (2026): USD 11-85 billion per severe AI disruption in the United States, by scenario. Says that cyber threats may slow AI adoption | Gains and losses are never set against each other. The losses are scenarios, not likelihoods. The victim's choice to switch systems off is mentioned once, for the PHP flaw, and not studied |
+| Khurana et al. (2026), preprint, doi:10.20944/preprints202611.0480.v1 | Cost of precautionary downtime after the PHP flaws, 46 organisations; stopping pays above a cutoff probability | One flaw, scenario costs; from the abstract, no split of true and false stops or link to AI gains. **Full text must be read** |
 | Eling (2026), North American Actuarial Journal, doi:10.1080/10920277.2026.2638235 | Source of the USD 11-85 billion | Known only through the OECD; **must be read before we cite its numbers** |
 
 Our contribution is the **shutdown margin**: downtime that the victim chooses. LG Energy Solution stopped all 15 battery plants on 6 December 2026 and said it had "preemptively shut down our systems to prevent further damage".
@@ -57,6 +58,8 @@ The manuscript proves these points with an explicit alarm distribution and both 
 **H1. Voluntary shutdowns are a large part of downtime.** Measure their share of events, and of downtime hours once end dates are collected. Report bounds that assign every `unclear` case first to one side, then to the other.
 
 **H2. Shutdowns cost output beyond the attacked firm.** Stacked event study of listed firms, their customers and matched controls, four quarters either side. Forced and precautionary events are estimated separately. Firms that shut down differ from those that do not, so this comparison is descriptive unless a source of outside variation is found (for example, a shared supplier that goes offline).
+
+Update, 30 December 2026: `src/12_h2_power.py` shows that even 100 firms can detect only a fall of 7.5% in yearly revenue, while a five-day stop costs about 0.7%. H2 will be run as registered, but the cost of short stops needs daily or weekly data.
 
 **H3. Alarm spreads.** Test whether a disclosed attack raises the shutdown rate among same-sector, same-country firms in the next 7 days, against 7 days before. A common attack on many firms would look the same, so compare firms that later confirm an intrusion with firms that report none.
 

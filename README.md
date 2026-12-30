@@ -20,6 +20,7 @@ The repository also holds an audit of Uguet & Jung (2027), "The economic impact 
 | `src/07_model_checks.py` | Numerical checks of the propositions in the manuscript, and the model figure |
 | `src/08_power.py` | Power of the planned tests (downloads SEC revenue data, no effects estimated) |
 | `src/09_paper_figures.py` | Sector figure and robustness numbers for the manuscript |
+| `src/12_h2_power.py` | Smallest revenue fall the registered H2 test could detect, by simulation |
 | `src/10_human_validation.py` | Blind coding sheets for two people, and scoring (`make`, `score`); run `make` only once |
 
 Run: `pip install -r requirements.txt`, then each script from the repository root. Outputs go to `data/` and `results/`.
@@ -28,7 +29,7 @@ Paper: in `paper/`, run `pdflatex manuscript`, `bibtex manuscript`, then `pdflat
 ## Data collected for the registered tests
 
 - `data/archive/`: weekly copies of the public incident list, saved by `src/11_archive_tracker.py` through GitHub Actions. They are not analysed before 31 July 2027.
-- `data/listed_parents.csv`: listed owners of the 120 disrupted organisations outside government and education, for H2. It is preliminary: rows with `checked` = `no` have not been verified, and no outcomes were looked up.
+- `data/listed_parents.csv`: listed owners of the 120 organisations outside government and education whose disruption followed a confirmed or suspected attack, for H2. Eleven disruptions of unknown cause still have to be added. 39 listed firms with quarterly revenue were found for October to December 2026. Rows with `checked` = `no` have not been verified. No outcomes were looked up.
 
 ## Blind human coding
 

@@ -14,12 +14,12 @@
 \newcommand{\PP}{\mathbb{P}}
 \title{Pulling the plug:\\self-imposed shutdowns and the net dividend of AI}
 \author{Quang-Vinh Dang\\\small British University Vietnam, Hung Yen, Vietnam\\\small vinh.dq4@buv.edu.vn \quad ORCID 0000-0002-3877-8024}
-\date{Working draft, 29 December 2026}
+\date{Working draft, 30 December 2026}
 \begin{document}
 \maketitle
 
 \begin{abstract}\noindent
-Artificial intelligence raises productivity, but it also makes cyber attacks cheaper. The gain therefore has to be set against attack losses, extra defence, and a cost that has received little attention: organisations that switch off their own systems when they suspect an intrusion. We model this choice and measure how common it is. In the model, a firm sees a noisy alarm and decides whether to stop. More frequent attacks raise the number of shutdowns, while shutdowns of firms that were never breached first rise and then fall. The option to stop caps the part of the firm's own loss that stopping can avoid, but not the loss to its customers, so the private dividend from AI can stay positive while the social dividend turns negative. We then code 412 incidents reported between 1 October and 28 December 2026. Of 223 disruptions not put down to a non-cyber cause, 63\% were started by the organisation itself and 12\% were forced by the attack or fault. Break-even arithmetic shows that published estimates of one year's addition to productivity from AI equal only 0.26 to 4.75 days of output. We do not yet estimate how much output shutdowns cost. We set out the tests that would, and show that data on listed firms alone are too few.
+Artificial intelligence raises productivity, but it may also make cyber attacks cheaper. The gain therefore has to be set against attack losses, extra defence, and a cost that has received little attention: organisations that switch off their own systems when they suspect an intrusion. We model this choice and measure its share among reported disruptions. In the model, a firm sees a noisy alarm and decides whether to stop. More frequent attacks raise the number of shutdowns, while shutdowns of firms that were never breached first rise and then fall when the alarm is normally distributed. Because the firm does not count the losses of its customers, the private dividend from AI can stay positive while the social dividend turns negative. We then code 412 incidents reported between 1 October and 28 December 2026. Of 223 disruptions not put down to a non-cyber cause, 63\% were started by the organisation itself or its supplier and 12\% were forced by the attack or fault. Break-even arithmetic shows that published estimates of one year's addition to productivity from AI equal only 0.26 to 4.75 days of output. We do not yet estimate how much output shutdowns cost. We set out pre-registered tests, and show that quarterly accounts are too noisy to reveal stops of a few days.
 
 \medskip\noindent\textbf{Keywords:} cybersecurity; artificial intelligence; productivity; downtime; externalities
 
@@ -32,7 +32,7 @@ Artificial intelligence raises productivity, but it also makes cyber attacks che
 
 On 6 December 2026 LG Energy Solution stopped production at 15 battery plants. The company said it had ``preemptively shut down our systems to prevent further damage'' \citep{techtarget2026}. Two days earlier the South African port operator Transnet had isolated the system that runs its container terminals after finding malware, and it handled cargo by hand until 17 December \citep{enca2026}. In both cases the operator, and not the attacker, turned the system off.
 
-Economic studies of cyber attacks usually treat downtime as something the attacker does to the victim. If much of it is instead a decision by the victim, three things change. The size of the loss depends on beliefs as well as on damage. Firms that were never breached can lose output. And the choice may be a poor one for society, because the firm that stops does not bear the losses of its customers.
+Economic studies of cyber attacks usually treat downtime as something the attacker does to the victim. If much of it is instead a decision by the victim, three things change. The size of the loss depends on beliefs as well as on damage. Firms that were never breached could lose output. And the choice may be a poor one for society, because the firm that stops does not bear the losses of its customers.
 
 This matters for the debate on artificial intelligence (AI). Estimates of the gain from AI are positive but uncertain \citep{acemoglu2025,oecd2024,aghion2024}. They do not subtract what AI may add to the cost of insecurity. We propose a simple balance:
 \begin{equation}\label{e:balance}
@@ -42,7 +42,7 @@ Only costs that change because of AI belong in this sum. Cyber crime that would 
 
 The paper makes three contributions. The first is a model of the decision to shut down under a noisy alarm. It separates true from false shutdowns, and private from social cost. The second is a dataset of 412 incidents from the last quarter of 2026, coded by who stopped the system. The third is a set of bounds and checks: how large the costs would have to be to cancel the AI gain, how far the evidence supports the claim that attacks surged, and why country-level output data cannot settle the question.
 
-Three findings stand out. Self-imposed shutdowns make up 63\% of the disruptions in our data, and between 63\% and 88\% depending on how unclear cases are treated. One year's addition to productivity from AI is worth between a quarter of a day and five days of output. Such gains build up over the years, so this is a comparison for the first year only. And the sources disagree about the surge: claims by ransomware groups rose by 71\% on the year before, while cyber incident filings by US listed companies barely moved.
+Three findings stand out. Self-imposed shutdowns make up 63\% of the reported disruptions in our data, and between 63\% and 88\% depending on how unclear cases are treated. One year's addition to productivity from AI is worth between a quarter of a day and five days of output. Such gains build up over the years, so this is a comparison for the first year only. And the sources disagree about the surge: claims by ransomware groups rose by 71\% on the year before, while cyber incident filings by US listed companies barely moved.
 
 The paper does not estimate the output lost to shutdowns. Company accounts for the fourth quarter of 2026 are not yet available, and Eurostat's monthly production series ends in October. Section~\ref{s:design} sets out the design for that test and its statistical power.
 
@@ -51,6 +51,8 @@ The paper does not estimate the output lost to shutdowns. Company accounts for t
 \paragraph{Security as an economic choice.} \citet{andersonmoore2006} and \citet{moore2010} argue that security failures often come from poor incentives and not only from poor technology. \citet{gordon2002} study how much a firm should spend to protect information, and find that for two broad classes of breach functions it should spend only a small part of the expected loss. \citet{kunreuther2003} show that a firm's incentive to invest falls when others can infect it. \citet{acemoglu2016} place this problem in a network and show that over-investment is also possible when attackers are strategic. These papers concern protection before an attack. We study a decision taken after an alarm.
 
 \paragraph{Losses to firms.} \citet{kamiya2021} find that attacks in which personal financial information is lost reduce shareholder wealth by much more than the direct cost. \citet{romanosky2016} finds that the typical recorded incident is cheap relative to revenue. \citet{florackis2022} and \citet{jamilov2021} build text-based measures of firms' exposure to cyber risk. Closest to our planned test, \citet{mutallimov2026} link incidents to quarterly accounts for 2014--2025 and find that ransomware acts as an availability shock, with operational disruption and lost earnings. They do not separate downtime imposed by the attacker from downtime chosen by the victim.
+
+\paragraph{Precautionary downtime.} The closest work on the shutdown itself is a preprint by \citet{khurana2026}, which we know only from its abstract. They list 46 organisations that took services offline when serious flaws in PHP became public, and cost these stops by scenario, from about USD 76,500 to 99 million in total. They also compare stopping with running, and find that stopping pays once the probability of a serious compromise passes about 0.45\%, if a compromise costs USD 1 million. That cutoff has the same logic as ours. We add a noisy alarm, which separates true from false shutdowns, and we bring in the losses of others and the link to the gain from AI. Our data cover many kinds of incident and not one flaw.
 
 \paragraph{Spillovers.} \citet{crosignani2023} study NotPetya and find that the fall in profits was amplified about four-fold through supply chains, with larger losses for customers that had few alternative suppliers. \citet{eisenbach2022} simulate an attack on a large bank and find sizeable spillovers through the payment system. \citet{welburn2022} and \citet{kokaji2022} use input--output methods to trace losses across sectors. The mechanism is the one documented for natural disasters by \citet{barrot2016} and \citet{carvalho2021}. \citet{gabaix2011} and \citet{acemoglu2012} explain when shocks to single firms show up in the aggregate.
 
@@ -89,7 +91,7 @@ Write $\phi$ and $\bar\Phi$ for the standard normal density and upper tail, and 
 
 \subsection{How shutdowns respond to the threat}
 
-Let $\Sigma(p)=p\,[1-F_1(s^*)]+(1-p)\,[1-F_0(s^*)]$ be the shutdown rate, and let $N(p)=(1-p)\,[1-F_0(s^*)]$ be the rate of \emph{false} shutdowns, those of clean firms.
+Let $\Sigma(p)=p\,[1-F_1(s^*)]+(1-p)\,[1-F_0(s^*)]$ be the shutdown rate, extended by its limits $\Sigma(0)=0$ and $\Sigma(1)=1$, and let $N(p)=(1-p)\,[1-F_0(s^*)]$ be the rate of \emph{false} shutdowns, those of clean firms.
 
 \begin{proposition}[More threat, more shutdowns]\label{p:more}
 Under Assumption~\ref{a:mlr}, $\Sigma$ is strictly increasing in $p$. So is the shutdown rate among clean firms, $1-F_0(s^*(p))$.
@@ -109,7 +111,7 @@ Propositions~\ref{p:false} and~\ref{p:share} separate two statements that are ea
 In the Gaussian case, as $\mu\to0$ the shutdown rate tends to $0$ if $p<c/l$ and to $1$ if $p>c/l$. As $\mu\to\infty$ it tends to $p$.
 \end{proposition}
 
-So the effect of AI on shutdowns depends on what it does for attackers. If it makes attacks more frequent, shutdowns rise. If it makes them harder to see, the effect need not go in one direction. With $p<c/l$, a somewhat weaker alarm can cause more shutdowns, but once the alarm is weak enough shutdowns disappear and losses grow.
+So the effect of AI on shutdowns depends on what it does for attackers. If it makes attacks more frequent, shutdowns rise. If it makes them harder to see, the effect need not go in one direction. With $p<c/l$, a somewhat weaker alarm can cause more shutdowns, as our numerical examples show for low values of $c/l$, but once the alarm is weak enough shutdowns disappear and losses grow.
 
 \subsection{Fear that spreads}
 
@@ -126,7 +128,7 @@ This suggests a test. A common attack also makes shutdowns cluster, but it does 
 Let $V(p)=c\,\Sigma(p)+l\,p\,F_1(s^*(p))$ be the firm's expected \emph{avoidable} loss, including the cost of shutdowns. Its total expected loss is $V(p)+mp$.
 
 \begin{proposition}[The option caps the avoidable loss]\label{p:cap}
-$V$ is increasing and concave in $p$, and $V(p)\le\min\{c,\,pl\}$.
+$V$ is strictly increasing and concave in $p$, and $V(p)\le\min\{c,\,pl\}$.
 \end{proposition}
 
 Now let the firm choose its use of AI, $a\in[0,\bar a]$, with productivity gain $g(a)$, $g(0)=0$, $g$ continuous and strictly increasing, and defence spending $d\in[0,\bar d]$. Compromise has probability $p(a,A,d)$, where $A\ge0$ is the AI capability of attackers. This function is continuous, increasing in $a$, strictly increasing in $A$ and decreasing in $d$. Define
@@ -140,7 +142,7 @@ and the \emph{private net dividend} $D(A)=W(A)-W_0$. Let shutdowns also cost cus
 (i) $D$ is strictly decreasing in $A$. (ii) $D(A)\ge g(\bar a)-c-m$ for every $A$. (iii) Suppose $p(0,0,0)=0$ and $p(a,A,d)\to1$ as $A\to\infty$, uniformly in $(a,d)$. Then the private dividend tends to $g(\bar a)-c-m$ and the social dividend to $g(\bar a)-c-m-e_c$. If $c+m<g(\bar a)<c+m+e_c$, the first limit is positive and the second negative.
 \end{proposition}
 
-Part (iii) is a limiting case, not a forecast. It shows where the two dividends come apart: the option that limits the firm's own loss does nothing for the losses of its customers.
+Part (iii) is a limiting case, not a forecast. It shows where the two dividends come apart: the firm limits its own loss by stopping, and its stops impose costs on customers that it does not count.
 
 \subsection{Do firms shut down too often?}
 
@@ -235,7 +237,9 @@ Figure~\ref{f:sector} shows the sectors. Self-initiated stops are the largest gr
 
 \subsection{What the share does and does not show}
 
-Four limits apply. First, this is a share of \emph{reported events}, and not of lost output or lost hours. Forced outages may last longer. We do not report durations, because end dates are often missing: 15 of the 47 fully restored cases have none. Second, reporting is selective. Large, English-speaking and public organisations are more likely to appear. Third, organisations may prefer to say that they acted themselves, which would push the share up. Fourth, one failure at a supplier can appear as several events.
+Five limits apply. First, this is a share of \emph{reported events}, and not of lost output or lost hours. Forced outages may last longer. We do not report durations, because end dates are often missing: 15 of the 47 fully restored cases have none. Second, reporting is selective. Large, English-speaking and public organisations are more likely to appear. Third, organisations may prefer to say that they acted themselves, which would push the share up. Fourth, one failure at a supplier can appear as several events, and a stop chosen by a supplier counts as self-initiated. Fifth, the source lists cyber incidents, so a false alarm that ended quietly is unlikely to appear. Of the 141 self-initiated stops, 113 belong to confirmed attacks and 28 to suspected ones.
+
+The fifth limit matters most for the link to the model. The model describes a decision taken before the firm knows whether it is compromised, and predicts rates among all firms. The data show how reported disruptions are composed, mostly after an attack was confirmed. They show that stopping is often the victim's decision. They do not test the propositions on false shutdowns.
 
 The model suggests a further caution. A high share of self-initiated stops does not mean that most were false alarms. By Proposition~\ref{p:share}, the share of shutdowns that are false falls as attacks become more frequent. The share that were false cannot be measured until organisations report what they found.
 
@@ -283,27 +287,29 @@ Table~\ref{t:gain} takes published estimates of the yearly gain from AI and expr
 \centering
 \caption{One year's gain from AI and the shocks in that year that would cancel it}\label{t:gain}
 \small
-\begin{tabular}{>{\raggedright\arraybackslash}p{4.8cm}rrrr}
+\begin{tabular}{>{\raggedright\arraybackslash}p{4.4cm}rrrrrr}
 \toprule
-Estimate & \multicolumn{2}{c}{Yearly gain} & \multicolumn{2}{c}{JLR-type shocks a year}\\
-\cmidrule(lr){2-3}\cmidrule(lr){4-5}
-& \% of output & Days of output & One economy & World\\
+& \multicolumn{2}{c}{Yearly gain} & \multicolumn{4}{c}{JLR-type shocks a year}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-7}
+& \% of & Days of & \multicolumn{2}{c}{One economy} & \multicolumn{2}{c}{World}\\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Estimate & output & output & Low cost & High cost & Low cost & High cost\\
 \midrule
-\citet{acemoglu2025} & 0.07 & 0.26 & 3 & 94\\
-\citet{oecdeo2026}, low & 0.18 & 0.66 & 11 & 324\\
-\citet{oecd2024}, low & 0.25 & 0.91 & 16 & 470\\
-\citet{oecd2024}, high & 0.60 & 2.19 & 41 & 1,201\\
-\citet{oecdeo2026}, high & 0.65 & 2.37 & 44 & 1,305\\
-\citet{aghion2024}, median & 0.68 & 2.48 & 46 & 1,368\\
-\citet{aghion2024}, comparison with electricity & 1.30 & 4.75 & 90 & 2,663\\
+\citet{acemoglu2025} & 0.07 & 0.26 & 3.2 & 0.7 & 94 & 21\\
+\citet{oecdeo2026}, low & 0.18 & 0.66 & 10.9 & 2.5 & 324 & 74\\
+\citet{oecd2024}, low & 0.25 & 0.91 & 15.9 & 3.6 & 470 & 107\\
+\citet{oecd2024}, high & 0.60 & 2.19 & 40.6 & 9.2 & 1,201 & 273\\
+\citet{oecdeo2026}, high & 0.65 & 2.37 & 44.1 & 10.0 & 1,305 & 297\\
+\citet{aghion2024}, median & 0.68 & 2.48 & 46.2 & 10.5 & 1,368 & 311\\
+\citet{aghion2024}, comparison with electricity & 1.30 & 4.75 & 90.0 & 20.4 & 2,663 & 605\\
 \bottomrule
 \end{tabular}
 
 \smallskip
-\parbox{0.96\textwidth}{\footnotesize The \citet{acemoglu2025} figure is as reported by \citet{imf2025}. The \citet{oecdeo2026} range is a later estimate by the same group as \citet{oecd2024}, so the two are not independent. All are additions to yearly total factor productivity growth, treated here as output. They use different methods and countries and are not strictly comparable. ``One economy'' counts shocks as large relative to that economy as JLR was to the UK; ``World'' counts events of the same dollar size. Both first subtract the 2026 rise in security spending, about 0.025\% of world output.}
+\parbox{0.96\textwidth}{\footnotesize The \citet{acemoglu2025} figure is as reported by \citet{imf2025}. The \citet{oecdeo2026} range is a later estimate by the same group as \citet{oecd2024}, so the two are not independent. The figures are additions to yearly growth of total factor productivity, except the comparison with electricity, which is for labour productivity. We treat all of them as output. They use different methods and countries and are not strictly comparable. ``One economy'' counts shocks as large relative to that economy as JLR was to the UK; ``World'' counts events of the same dollar size. Low cost: USD 570 million, from the UK statistics office. High cost: USD 2.5 billion, from the Cyber Monitoring Centre. All counts first subtract the 2026 rise in security spending, about 0.025\% of world output.}
 \end{table}
 
-For scale we use the stoppage at Jaguar Land Rover (JLR) in September 2025. The UK statistics office reported that motor vehicle production, which the stoppage hit hardest, took 0.17 percentage points off output in that month \citep{rte2025}. We use this figure as a proxy. It covers the whole industry, which may overstate the effect of JLR, and only one month, which may understate it. That is about 0.014\% of a year's output, or roughly USD 570 million, if nothing was made up later. At the lowest estimate of the gain, about three shocks a year of the same relative size would cancel the gain of one economy. For the world as a whole it would take about 94 events a year of the same dollar size. At the highest estimate the numbers are 90 and about 2,700.
+For scale we use the stoppage at Jaguar Land Rover (JLR) in September 2025. The UK statistics office reported that motor vehicle production, which the stoppage hit hardest, took 0.17 percentage points off output in that month \citep{rte2025}. We use this figure as a proxy. It covers the whole industry, which may overstate the effect of JLR, and only one month and one industry, which may understate it. That is about 0.014\% of a year's output, or roughly USD 570 million, if nothing was made up later. The Cyber Monitoring Centre, a British non-profit, put the cost to the UK much higher, at GBP 1.9 billion or about USD 2.5 billion \citep{cmc2025}. Its figure includes suppliers, dealers and later months, but it measures financial loss and not value added. We use the two as a low and a high cost. At the lowest estimate of the gain, one to three shocks a year of the same relative size would be enough to cancel the gain of one economy (a single one at the high cost), and between 21 and 94 events of the same dollar size would cancel that of the world. At the highest estimate the ranges are 20 to 90 and about 600 to 2,700.
 
 The rise in security spending comes from a forecast by Gartner that we know only through press reports, and only part of it is due to AI. It is small in any case. Even if all of it were charged to AI, it would take a third of the lowest gain and 2\% of the highest.
 
@@ -334,7 +340,7 @@ Yearly gain & 2 days & 5 days & 14 days\\
 \parbox{0.94\textwidth}{\footnotesize Assumes that half of output is lost while stopped ($\varphi=0.5$), that nothing is made up later, and that no one else is affected. Above 100 means more than one shutdown a year for every firm. Shares are illustrative.}
 \end{table}
 
-At the low end, a five-day stop at a tenth of the economy would be enough. At the high end, two thirds of the economy would have to stop for two weeks. Losses to customers would lower these shares. If customers lost four times as much as the firms that stopped, as \citet{crosignani2023} find for one extreme event, the total loss would be five times the direct loss and the shares would fall to a fifth.
+At the low end, a five-day stop at a tenth of the economy would be enough. At the high end, two thirds of the economy would have to stop for two weeks. Losses to customers would lower these shares. If customers lost four times as much as the firms that stopped, as \citet{crosignani2023} find for the profits of firms hit by one extreme and destructive attack, the total loss would be five times the direct loss and the shares would fall to a fifth.
 
 Two lessons follow. The answer depends more on the productivity estimate, which varies almost twenty-fold, than on the accuracy of any single cost. And the comparison covers a single year. Gains from AI accumulate, so over a longer horizon the costs would have to grow as well for the net dividend to turn negative.
 
@@ -354,11 +360,11 @@ These points concern the method and the data, and not the question, which we sha
 
 The descriptions of the 2026 events have already been read, so nothing about their composition can be called pre-registered. The confirmatory tests of composition and contagion will therefore use events that start on or after 1 January 2027. For revenue, no outcome after the third quarter of 2025 has been examined. The hypotheses, sample and tests were registered with the Open Science Framework on 29 December 2026, before the confirmatory sample for H1 and H3 begins (\url{https://osf.io/7awyz}, under embargo until 31 December 2027). The sample for H2 also includes disruptions from the last quarter of 2026, whose descriptions we had read.
 
-\paragraph{H1. Self-initiated stops are the majority.} We will test whether more than half of the disruptions between 1 January and 30 June 2027 are self-initiated, with the same codebook and with human coders. Unclear cases count against the hypothesis.
+\paragraph{H1. Self-initiated stops are the majority.} We will test whether more than half of the disruptions between 1 January and 30 June 2027 are self-initiated, with the same codebook and with human coders. Mixed and unclear cases count against the hypothesis. If the two coders agree on the type of stop with a kappa below 0.6, we will report H1 as not testable.
 
-\paragraph{H2. Shutdowns cost revenue.} We will compare listed firms with a disruption with matched firms in the same industry, four quarters before and after, using an estimator that is robust to staggered timing \citep{baker2022}. Forced and self-initiated stops are estimated separately. The comparison between the two is descriptive, because firms that shut down differ from those that do not. Customers are studied in the same way, following \citet{crosignani2023}.
+\paragraph{H2. Disrupted firms lose revenue.} We will compare listed firms with a disruption with firms matched on industry and size, four quarters before and after, using an estimator that is robust to staggered timing \citep{baker2022}. The outcome is year-on-year log growth in quarterly revenue, winsorised at 1\% and 99\% and averaged over the quarter of the event and the next three, with errors clustered by firm. The test pools all disruptions, so it does not isolate the cost of shutdowns. Forced and self-initiated stops are also shown separately, as description only, because firms that shut down differ from those that do not. An analysis of customers, following \citet{crosignani2023}, would be exploratory; it is not registered.
 
-\paragraph{H3. Alarm spreads.} Corollary~\ref{c:fear} predicts more shutdowns among clean firms after an attack on a similar firm. We will test whether a confirmed attack is followed within seven days by more self-initiated stops, without a confirmed breach, in the same sector and region. A common attack would look similar, and failed attempts can set off alarms at clean firms without any news effect. The test needs later reports of what each firm found, and even then it can show clustering among clean firms but not prove its cause.
+\paragraph{H3. Alarm spreads.} Corollary~\ref{c:fear} predicts more shutdowns among clean firms after an attack on a similar firm. We will test whether a confirmed attack is followed within seven days by more self-initiated stops, without a confirmed breach, in the same sector and region. A common attack would look similar, and failed attempts can set off alarms at clean firms without any news effect. As a check, we will repeat the test with attacks in the \emph{next} seven days, which should show no effect. The link to the corollary is loose. A stop ``without a confirmed breach'' is not known to come from a clean firm; in the 2026 data these are the 28 suspected cases. The test can show clustering but not prove its cause.
 
 \subsection{What these tests can detect}
 
@@ -376,9 +382,9 @@ H1 & a share of 63\% & 93 disruptions give 80\% power\\
 & a share of 60\% & 158 disruptions give 80\% power\\
 & a share of 55\% & 620 disruptions give 80\% power\\
 \addlinespace
-H2 & revenue growth varies as in 2025 & 5 firms detect a fall of 24\%\\
-& & 50 firms detect a fall of 7\%\\
-& & 100 firms detect a fall of 5\%\\
+H2 & revenue growth varies as in 2022--2025 & 39 firms detect a fall of 11.8\% (43 days of sales)\\
+& & 100 firms detect a fall of 7.5\% (28 days)\\
+& & 400 firms detect a fall of 3.9\% (14 days)\\
 \addlinespace
 H3 & one attack raises the rate by 25\% & power is 25\%\\
 & one attack raises the rate by 50\% & power is 60\%\\
@@ -387,16 +393,18 @@ H3 & one attack raises the rate by 25\% & power is 25\%\\
 \end{tabular}
 
 \smallskip
-\parbox{0.95\textwidth}{\footnotesize H1: exact one-sided test at 5\%. H2: smallest effect detected with 80\% power in a two-sided test at 5\%, from the standard deviation of yearly revenue growth across US firms with quarterly revenue of at least USD 50 million (0.19 after winsorising and removing the previous year's growth). H3: 2,000 simulated half-years at the November--December 2026 rates, 11 sector--region cells with any such stop, about 87 expected stops; the test rejects in 5\% of samples when there is no effect.}
+\parbox{0.95\textwidth}{\footnotesize H1: exact one-sided test at 5\%. H2: smallest fall, averaged over four quarters, detected with 80\% power in a two-sided test at 5\%. It comes from 13,730 placebo events (firm-quarters) among US firms with quarterly revenue of at least USD 50 million, all before October 2025, each compared with the five firms nearest in size. Industry matching could lower these figures, and so could the size of the victims: among firms with quarterly revenue above USD 1 billion, 100 firms detect a fall of 6.6\%, and above USD 20 billion, 4.1\%. Days are days of sales in a year. H3: 2,000 simulated half-years at the November--December 2026 rates, 11 sector--region cells with any such stop, about 87 expected stops; the test rejects in 5\% of samples when there is no effect.}
 \end{table}
 
 H1 is well powered if the share stays near its 2026 level. H3 can detect a doubling of the shutdown rate but would probably miss an increase of a quarter. Its power is also overstated if attacks come in waves or if the high rates of late 2026 do not last.
 
-H2 is the problem. By exact name, only 5 of the 209 disruptions with a confirmed or suspected attack belong to a firm that reports revenue to the SEC. With so few firms, the test could find only a fall in quarterly revenue of about a quarter. With 100 firms it could find a fall of about 5\%, which is close to five days of sales in a quarter. Many victims are public bodies, schools and private firms, and others are subsidiaries or are listed elsewhere. H2 therefore needs links from subsidiaries to parents, and firms listed outside the United States. We will treat it as a confirmatory test only if at least 100 firms are matched, and as exploratory otherwise.
+H2 is the problem, and the number of firms is only part of it. By exact name, only 5 of the 209 disruptions with a confirmed or suspected attack belong to a firm that reports to the SEC. Tracing owners by hand and adding exchanges outside the United States raises this to 39 listed firms with quarterly revenue, among the 120 organisations outside government and education whose disruption followed a confirmed or suspected attack. Another 11 disruptions with no disclosed cause, several of them at large listed firms, also belong to the registered sample and have not been traced. In 28 of them the affected business is the whole firm or, by our estimate, a large part of it; in most of the others any effect would be diluted in the accounts of the parent. At the pace of November and December, the sample could reach 100 firms by June 2027. None of the 39 cases is a purely forced stop, so accounts of listed firms cannot yet show whether forced and chosen stops differ in cost.
+
+Even 100 firms would not be enough to see a typical shutdown. A firm that stops for five days and loses half of its sales in that time loses about 0.7\% of a year's revenue, and for two weeks the figure is 1.9\%. The test needs a fall of 7.5\%, or about 4\% if all the firms were very large. It can therefore find only severe and lasting damage, and a result of no effect would not mean that shutdowns are cheap. The registration gave smaller figures (24\%, 7\% and 5\% for 5, 50 and 100 firms), because it used the variation of a single quarter and not of the registered outcome. The figures in Table~\ref{t:power}, computed on 30 December 2026, replace them; the test itself is unchanged. We will treat it as confirmatory only if at least 100 firms are matched, as registered. Measuring the cost of a short stop needs data closer to the event, such as daily output, port calls, card payments or the losses that firms report.
 
 \section{Discussion}\label{s:disc}
 
-\paragraph{For firms.} A firm that treats stopping as the safe option may be right about its own loss. Proposition~\ref{p:cap} says the option caps the avoidable part of it. The practical levers are the cost of a stop, $c$, and the quality of the alarm, $\mu$. Systems that can be isolated piece by piece reduce the first. Better detection need not reduce the number of stops. When compromise is unlikely, an alarm that carries no information causes none, and a somewhat better alarm causes some. What better detection does is direct the stops to the right firms.
+\paragraph{For firms.} A firm that treats stopping as the safe option may be right about its own loss. Proposition~\ref{p:cap} says the option caps the avoidable part of it. The practical levers are the cost of a stop, $c$, and the quality of the alarm, $\mu$. Systems that can be isolated piece by piece reduce the first. Better detection lowers the firm's expected avoidable loss, but it need not reduce the number of stops, or even of false ones. When compromise is unlikely, an alarm that carries no information causes none, and a somewhat better alarm causes some.
 
 \paragraph{For policy.} It is tempting to conclude that firms stop too often. Proposition~\ref{p:soc} shows that this needs evidence on two spillovers, from stopping and from running while infected. We know of no estimate that compares them. The most useful step for now is information. If organisations that stop had to report later whether they had been breached, how long they were down, and who depended on them, both the false share and the external cost could be measured. The SEC's item 1.05 covers only incidents that the firm considers material, and a precautionary stop with no breach may never be reported.
 
@@ -404,11 +412,11 @@ H2 is the problem. By exact name, only 5 of the 209 disruptions with a confirmed
 
 \section{Limitations}\label{s:limits}
 
-The event data cover less than three months, come from one tracker, and over-represent the United States and Europe. The codes have not been validated by human coders. They record what organisations said, which is not always what happened. The link from AI to attack frequency is assumed in the model and not shown in the data. The break-even figures combine studies with different methods, and they cover one year. The shutdown cost, which is the central term of the paper, is still to be estimated.
+The event data cover less than three months, come from one tracker, and over-represent the United States and Europe. They contain few false alarms, if any, so they cannot test what the model says about them. The codes have not been validated by human coders. They record what organisations said, which is not always what happened. The link from AI to attack frequency is assumed in the model and not shown in the data. The break-even figures combine studies with different methods, and they cover one year. The shutdown cost, which is the central term of the paper, is still to be estimated.
 
 \section{Conclusion}
 
-In late 2026 most reported cyber disruptions in our data began with a decision by the victim. A simple model explains why such decisions become more common as attacks do, why the share of false alarms falls even when their number grows, and why a choice that protects the firm can leave its customers worse off. Whether shutdowns consume a meaningful part of the gain from AI depends on two numbers that are not yet known well: the size of that gain, and the output lost per shutdown. The first is the subject of a large literature. The second needs data on many more firms than those listed in the United States, together with a record of who switched off, for how long, and what they found.
+In late 2026 most reported cyber disruptions in our data began with a decision by the victim or its supplier. A simple model explains why such decisions become more common as attacks do, why the share of false alarms can fall even when their number grows, and why a choice that protects the firm can leave its customers worse off. Whether shutdowns consume a meaningful part of the gain from AI depends on three numbers that are not yet known well: the size of that gain, how far AI raises the frequency of attacks, and the output lost per shutdown. The first is the subject of a large literature. The second is assumed in our model, and our sources disagree on whether attacks have risen at all. The third needs daily or weekly data on output, because quarterly accounts are too noisy, together with a record of who switched off, for how long, and what they found.
 
 \singlespacing
 \section*{Declarations}

@@ -1,0 +1,62 @@
+{
+  "quarters": "CY2021Q1 to CY2025Q3",
+  "placebo_events": 13730,
+  "firms_per_event_quarter": [
+    1773,
+    1744,
+    1731,
+    1704,
+    1737,
+    1688,
+    1683,
+    1670
+  ],
+  "sd_of_matched_change": 0.2841,
+  "smallest_detectable_fall": {
+    "39": {
+      "mde_log": 0.1252,
+      "mde_pct": 11.8,
+      "days_of_yearly_sales": 42.9,
+      "size_of_test": 0.046
+    },
+    "50": {
+      "mde_log": 0.111,
+      "mde_pct": 10.5,
+      "days_of_yearly_sales": 38.3,
+      "size_of_test": 0.049
+    },
+    "100": {
+      "mde_log": 0.0785,
+      "mde_pct": 7.5,
+      "days_of_yearly_sales": 27.6,
+      "size_of_test": 0.052
+    },
+    "200": {
+      "mde_log": 0.0554,
+      "mde_pct": 5.4,
+      "days_of_yearly_sales": 19.7,
+      "size_of_test": 0.046
+    },
+    "400": {
+      "mde_log": 0.0394,
+      "mde_pct": 3.9,
+      "days_of_yearly_sales": 14.1,
+      "size_of_test": 0.048
+    }
+  },
+  "larger_firms": {
+    "quarterly revenue above USD 1 billion": {
+      "placebo_events": 4574,
+      "mde_pct_100_firms": 6.6
+    },
+    "quarterly revenue above USD 20 billion": {
+      "placebo_events": 249,
+      "mde_pct_100_firms": 4.1
+    }
+  },
+  "loss_as_pct_of_yearly_sales": {
+    "5 days, half of sales lost, whole firm": 0.68,
+    "14 days, half of sales lost, whole firm": 1.92,
+    "30 days, half of sales lost, whole firm": 4.11
+  }
+}
