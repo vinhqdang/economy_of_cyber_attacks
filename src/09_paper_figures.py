@@ -30,7 +30,8 @@ def main():
         x = pd.read_csv(os.path.join(D, "coding", f"pass_{k}.csv"), keep_default_na=False)
         x = x[x.id.isin(f.id) & (x.disruption == 1) & (x.cyber_status != "noncyber")]
         out[f"pass_{k}_only"] = {"n": len(x), "self_initiated_pct": round(100 * (x.stop_type == "precautionary").mean(), 1)}
-    gains = {"0.07%": 0.07, "0.25%": 0.25, "0.60%": 0.60, "0.68%": 0.68, "1.30%": 1.30}   # see src/05_balance_sheet.py
+    gains = {"0.07%": 0.07, "0.18%": 0.18, "0.25%": 0.25, "0.60%": 0.60, "0.65%": 0.65,
+             "0.68%": 0.68, "1.30%": 1.30}   # see src/05_balance_sheet.py
     out["share_of_economy_shut_once_a_year_pct"] = {     # s = gain in days / (half of output lost * days stopped)
         g: {f"{d} days": round(100 * v / 100 * 365 / (0.5 * d), 1) for d in (2, 5, 14)} for g, v in gains.items()}
     json.dump(out, open(os.path.join(RES, "events_robustness.json"), "w"), indent=2)

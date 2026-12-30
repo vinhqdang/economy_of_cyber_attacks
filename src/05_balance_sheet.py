@@ -13,8 +13,10 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 WORLD_GDP_2025 = 118.618878739e12     # World Bank NY.GDP.MKTP.CD, world, 2025 (2026 not yet published)
 GAINS = {                             # percentage points per year
     "Acemoglu (2025), as reported in IMF WP/25/76": 0.07,
+    "OECD (2026), low": 0.18,             # Economic Outlook 2026/2, p. 88
     "OECD (2024), low": 0.25,
     "OECD (2024), high": 0.60,
+    "OECD (2026), high": 0.65,
     "Aghion and Bunel (2024), median": 0.68,
     "Aghion and Bunel (2024), comparison with electricity": 1.30,
 }

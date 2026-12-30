@@ -58,6 +58,8 @@ The paper does not estimate the output lost to shutdowns. Company accounts for t
 
 \paragraph{AI and output.} Experiments and field studies find large gains on specific tasks \citep{noy2023,brynjolfsson2025}. Aggregate estimates differ widely: \citet{acemoglu2025} expects small effects over ten years, while \citet{aghion2024} and \citet{oecd2024} report larger ones for productivity growth. \citet{choi2026} is the closest theoretical paper. A firm chooses its use of AI and its security together, and better AI can lead it to deploy less. In that model a firm may stop using AI, but it does not decide whether to stop its systems after an alarm. \citet{mosk2026} studies the opposite channel, AI as a help to defenders.
 
+Among the sources we have read, the \citet{oecdeo2026} comes closest to placing both sides in one document. It projects that AI will add 0.18 to 0.65 percentage points a year to productivity growth, based on \citet{filippucci2026}. In a separate box it reports scenario estimates of the loss from severe AI-related disruptions and warns that perceived risks may slow adoption. It does not subtract the losses from the gains, and it notes that the scenarios show how severe such events could be and not how likely they are. It also mentions a choice of the kind we study. When details of a serious flaw in the PHP software became public earlier than planned, organisations ``had to update systems rapidly or take services offline''. The report does not analyse that choice, which is the subject of this paper.
+
 \paragraph{Country-level estimates.} \citet{uguet2027} estimate the effect of attacks with a production function for a panel of countries. Section~\ref{s:macro} explains why we do not follow that route.
 
 \section{A model of the decision to shut down}\label{s:model}
@@ -288,15 +290,17 @@ Estimate & \multicolumn{2}{c}{Yearly gain} & \multicolumn{2}{c}{JLR-type shocks 
 & \% of output & Days of output & One economy & World\\
 \midrule
 \citet{acemoglu2025} & 0.07 & 0.26 & 3 & 94\\
+\citet{oecdeo2026}, low & 0.18 & 0.66 & 11 & 324\\
 \citet{oecd2024}, low & 0.25 & 0.91 & 16 & 470\\
 \citet{oecd2024}, high & 0.60 & 2.19 & 41 & 1,201\\
+\citet{oecdeo2026}, high & 0.65 & 2.37 & 44 & 1,305\\
 \citet{aghion2024}, median & 0.68 & 2.48 & 46 & 1,368\\
 \citet{aghion2024}, comparison with electricity & 1.30 & 4.75 & 90 & 2,663\\
 \bottomrule
 \end{tabular}
 
 \smallskip
-\parbox{0.96\textwidth}{\footnotesize The \citet{acemoglu2025} figure is as reported by \citet{imf2025}. All are additions to yearly total factor productivity growth, treated here as output. They use different methods and countries and are not strictly comparable. ``One economy'' counts shocks as large relative to that economy as JLR was to the UK; ``World'' counts events of the same dollar size. Both first subtract the 2026 rise in security spending, about 0.025\% of world output.}
+\parbox{0.96\textwidth}{\footnotesize The \citet{acemoglu2025} figure is as reported by \citet{imf2025}. The \citet{oecdeo2026} range is a later estimate by the same group as \citet{oecd2024}, so the two are not independent. All are additions to yearly total factor productivity growth, treated here as output. They use different methods and countries and are not strictly comparable. ``One economy'' counts shocks as large relative to that economy as JLR was to the UK; ``World'' counts events of the same dollar size. Both first subtract the 2026 rise in security spending, about 0.025\% of world output.}
 \end{table}
 
 For scale we use the stoppage at Jaguar Land Rover (JLR) in September 2025. The UK statistics office reported that motor vehicle production, which the stoppage hit hardest, took 0.17 percentage points off output in that month \citep{rte2025}. We use this figure as a proxy. It covers the whole industry, which may overstate the effect of JLR, and only one month, which may understate it. That is about 0.014\% of a year's output, or roughly USD 570 million, if nothing was made up later. At the lowest estimate of the gain, about three shocks a year of the same relative size would cancel the gain of one economy. For the world as a whole it would take about 94 events a year of the same dollar size. At the highest estimate the numbers are 90 and about 2,700.
@@ -317,9 +321,11 @@ A second way to read the table uses shutdowns directly. If a share $s$ of the ec
 Yearly gain & 2 days & 5 days & 14 days\\
 \midrule
 0.07\% & 26 & 10 & 4\\
+0.18\% & 66 & 26 & 9\\
 0.25\% & 91 & 36 & 13\\
 0.60\% & 219 & 88 & 31\\
-0.68\% & 248 & 99 & 36\\
+0.65\% & 237 & 95 & 34\\
+0.68\% & 248 & 99 & 35\\
 1.30\% & 474 & 190 & 68\\
 \bottomrule
 \end{tabular}

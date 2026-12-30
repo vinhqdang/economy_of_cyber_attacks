@@ -119,6 +119,7 @@ Eurostat data end in October 2026. Hypotheses, codebook and code should be regis
 - IMF (2025). The global impact of AI: Mind the gap. Working Paper 25/76.
 - Mosk, T. (2026). Does frontier AI strengthen cyber defense? Evidence from Project Glasswing. arXiv:2611.06629.
 - Mutallimov, T., Etgar Itzhaki, D., & Moore, T. (2026). How do cyber attacks impact corporate balance sheets and income statements? WEIS 2026.
+- OECD (2026). OECD Economic Outlook, Volume 2026 Issue 2. doi:10.1787/7d1b78b8-en
 - OECD (2024). Miracle or myth? Assessing the macroeconomic productivity gains from artificial intelligence.
 - Uguet, C., & Jung, J. (2027). The economic impact of cyberattacks. Journal of Digital Economy, 6, 69-79.
 - Jaguar Land Rover figure: ONS, reported by RTE, https://www.rte.ie/news/business/2025/1113/1543704-uk-gdp-figures
