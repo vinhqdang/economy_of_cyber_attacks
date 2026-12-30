@@ -19,7 +19,8 @@ Only costs that *change because of AI* belong in this sum. Cyber crime that woul
 | Mutallimov, Etgar Itzhaki & Moore (2026) | Firm-level event study, 338 US incidents, 2014-2025 | Does not separate forced from voluntary downtime |
 | Choi (2026) | Firm chooses AI deployment and security together; better AI can mean less deployment | Theory only; a firm may stop using AI, but does not choose whether to stop its systems after an alarm |
 | Mosk (2026) | Early access to frontier AI helped defenders find and fix flaws | Vulnerabilities, not output |
-| OECD Economic Outlook 2026/2 | Reported to give costs of severe AI-related disruptions | Seen only in a search summary; **must be read before we claim novelty** |
+| OECD Economic Outlook 2026/2 (read 30 December 2026; Box 2.6, pp. 87-88, 98-99) | Projects 0.18-0.65 percentage points a year of productivity growth from AI, and quotes Eling (2026): USD 11-85 billion per severe AI disruption in the United States, by scenario. Says that cyber threats may slow AI adoption | Gains and losses are never set against each other. The losses are scenarios, not likelihoods. The victim's choice to switch systems off is mentioned once, for the PHP flaw, and not studied |
+| Eling (2026), North American Actuarial Journal, doi:10.1080/10920277.2026.2638235 | Source of the USD 11-85 billion | Known only through the OECD; **must be read before we cite its numbers** |
 
 Our contribution is the **shutdown margin**: downtime that the victim chooses. LG Energy Solution stopped all 15 battery plants on 6 December 2026 and said it had "preemptively shut down our systems to prevent further damage".
 
