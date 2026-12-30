@@ -89,6 +89,8 @@ From `src/06_events.py`, events starting 1 October to 28 December 2026, mostly U
 
 This is a share of reported events, not of lost output. Forced outages may be longer or costlier. Organisations also prefer to say that they acted themselves, which pushes the share up. Durations are not reported because end dates are often missing.
 
+**Exploratory addition, 30 December 2026 (not registered).** `src/13_php_shutdowns.py` looks at 753 services listed as taken offline after the PHP flaws of 21 October 2026. The list gives a median of 27 hours, but only for services with clock times for both the stop and the return. Counting those still down gives 96 hours; without assumptions about them, the list only limits the median to 36 to 129 hours. Japan drives this (104 hours, against 24 elsewhere). 179 organisations said that nothing had been found, 5 reported an intrusion or attack, and 547 have no statement, so the share of false shutdowns still cannot be measured. The list was built by searching for shutdowns and is 77% Japanese. It is not added to the event data and does not change H1.
+
 ## 8. Did attacks really surge in Q4 2026?
 
 The sources disagree, and the paper has to say so.

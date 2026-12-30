@@ -1,0 +1,222 @@
+{
+  "n": 753,
+  "status": {
+    "back": 445,
+    "down": 231,
+    "partial": 77
+  },
+  "type": {
+    "site": 358,
+    "government": 239,
+    "platform": 122,
+    "university": 34
+  },
+  "country": {
+    "JP": 583,
+    "DE": 69,
+    "NL": 30,
+    "FR": 17,
+    "not given": 15,
+    "US": 5,
+    "NO": 5,
+    "GB": 4
+  },
+  "japan_pct": 77.4,
+  "start_day": {
+    "2026-10-21": 256,
+    "2026-10-22": 198,
+    "2026-10-23": 72,
+    "2026-10-24": 14,
+    "2026-10-25": 11,
+    "2026-10-26": 97,
+    "2026-10-27": 73,
+    "2026-10-28": 15,
+    "2026-10-29": 15,
+    "2026-10-30": 2
+  },
+  "before_fix": {
+    "yes": 112,
+    "unclear": 95,
+    "recorded_after": 546
+  },
+  "downtime": {
+    "mid": {
+      "n": 753,
+      "seen_back": 445,
+      "median_h": 95.8,
+      "p75_h": 138.8,
+      "still_off_pct": {
+        "6h": 80.0,
+        "24h": 67.3,
+        "72h": 55.4,
+        "168h": 9.4
+      }
+    },
+    "shortest": {
+      "n": 753,
+      "seen_back": 445,
+      "median_h": 36.0,
+      "p75_h": 96.7,
+      "still_off_pct": {
+        "6h": 63.2,
+        "24h": 53.5,
+        "72h": 36.4,
+        "168h": 0.8
+      }
+    },
+    "longest": {
+      "n": 753,
+      "seen_back": 445,
+      "median_h": 129.0,
+      "p75_h": null,
+      "still_off_pct": {
+        "6h": 95.0,
+        "24h": 77.0,
+        "72h": 63.3,
+        "168h": 42.5
+      }
+    },
+    "clock_times_only_no_censoring": {
+      "n": 179,
+      "median_h": 27.1,
+      "p75_h": 93.2
+    }
+  },
+  "downtime_by_group": {
+    "Japan": {
+      "n": 583,
+      "seen_back": 314,
+      "median_h": 104.3,
+      "p75_h": 141.6,
+      "still_off_pct": {
+        "6h": 82.6,
+        "24h": 75.5,
+        "72h": 64.0,
+        "168h": 10.2
+      },
+      "median_limits_h": [
+        48.5,
+        155.2
+      ]
+    },
+    "elsewhere": {
+      "n": 170,
+      "seen_back": 131,
+      "median_h": 24.0,
+      "p75_h": 96.0,
+      "still_off_pct": {
+        "6h": 73.3,
+        "24h": 44.6,
+        "72h": 31.9,
+        "168h": 9.2
+      },
+      "median_limits_h": [
+        11.4,
+        50.0
+      ]
+    },
+    "government": {
+      "n": 239,
+      "seen_back": 139,
+      "median_h": 96.0,
+      "p75_h": 138.5,
+      "still_off_pct": {
+        "6h": 81.6,
+        "24h": 67.3,
+        "72h": 56.2,
+        "168h": 0.0
+      }
+    },
+    "other owners": {
+      "n": 514,
+      "seen_back": 306,
+      "median_h": 95.5,
+      "p75_h": 139.4,
+      "still_off_pct": {
+        "6h": 79.2,
+        "24h": 67.3,
+        "72h": 55.1,
+        "168h": 11.7
+      }
+    },
+    "before the fix": {
+      "n": 112,
+      "seen_back": 83,
+      "median_h": 26.5,
+      "p75_h": 141.0,
+      "still_off_pct": {
+        "6h": 80.4,
+        "24h": 51.8,
+        "72h": 36.6,
+        "168h": 16.7
+      }
+    },
+    "21-22 October": {
+      "n": 454,
+      "seen_back": 308,
+      "median_h": 100.5,
+      "p75_h": 142.5,
+      "still_off_pct": {
+        "6h": 89.0,
+        "24h": 73.5,
+        "72h": 61.8,
+        "168h": 10.8
+      }
+    },
+    "from 23 October": {
+      "n": 299,
+      "seen_back": 137,
+      "median_h": 64.2,
+      "p75_h": 113.6,
+      "still_off_pct": {
+        "6h": 66.3,
+        "24h": 59.7,
+        "72h": 44.0,
+        "168h": 11.5
+      }
+    }
+  },
+  "outcome": {
+    "counts": {
+      "no_statement": 547,
+      "none_found": 179,
+      "not_attack": 22,
+      "incident": 5
+    },
+    "said_anything": 206,
+    "by_status": {
+      "incident": {
+        "back": 1,
+        "down": 2,
+        "partial": 2
+      },
+      "no_statement": {
+        "back": 327,
+        "down": 166,
+        "partial": 54
+      },
+      "none_found": {
+        "back": 103,
+        "down": 55,
+        "partial": 21
+      },
+      "not_attack": {
+        "back": 14,
+        "down": 8,
+        "partial": 0
+      }
+    },
+    "coding": {
+      "rows_read_twice": 753,
+      "agreement_pct": 98.7,
+      "kappa": 0.97
+    }
+  },
+  "cutoff_pct": {
+    "assumed_by_khurana": 0.45,
+    "clock_times_only": 2.03,
+    "shortest": 2.7,
+    "mid": 7.18,
+    "longest": 9.68
+  }
+}

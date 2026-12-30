@@ -21,10 +21,15 @@ The repository also holds an audit of Uguet & Jung (2027), "The economic impact 
 | `src/08_power.py` | Power of the planned tests (downloads SEC revenue data, no effects estimated) |
 | `src/09_paper_figures.py` | Sector figure and robustness numbers for the manuscript |
 | `src/12_h2_power.py` | Smallest revenue fall the registered H2 test could detect, by simulation |
+| `src/13_php_shutdowns.py` | Exploratory, not registered: how long services stayed offline after the October 2026 PHP flaws, and what they said they found |
 | `src/10_human_validation.py` | Blind coding sheets for two people, and scoring (`make`, `score`); run `make` only once |
 
 Run: `pip install -r requirements.txt`, then each script from the repository root. Outputs go to `data/` and `results/`.
 Paper: in `paper/`, run `pdflatex manuscript`, `bibtex manuscript`, then `pdflatex manuscript` twice.
+
+## PHP shutdowns, October 2026 (exploratory)
+
+`data/php_shutdowns.csv` holds facts and source links for 753 entries of the public archive at https://phpvulnerabilities.app/outages/ (last updated 30 October 2026). The text of the archive is not copied. Being listed does not mean that a service was breached. The list was built by searching for shutdowns, so it cannot show how common they were. These cases are kept apart from `data/events_coded.csv`.
 
 ## Data collected for the registered tests
 
