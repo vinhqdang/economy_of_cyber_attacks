@@ -180,7 +180,7 @@ def write_coding(ws, rows):
                 f'+($H${FIRST}:$H${LAST}="")+($I${FIRST}:$I${LAST}=""))>0))')
     ws["D2"] = (f'=SUMPRODUCT(($F${FIRST}:$F${LAST}<>"")*($G${FIRST}:$G${LAST}<>"")'
                 f'*((($F${FIRST}:$F${LAST}&"")="0")<>($G${FIRST}:$G${LAST}="none")))')
-    ws["E2"] = "Both counts must be 0 before the file is returned."
+    ws["E2"] = "Read the Guide sheet first. Both counts must be 0 before the file is returned."
     ws["E2"].font = Font(italic=True, size=10)
     ws["B2"].font = ws["D2"].font = bold
     ws["B2"].alignment = ws["D2"].alignment = Alignment(horizontal="left")

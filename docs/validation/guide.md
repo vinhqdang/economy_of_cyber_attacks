@@ -1,16 +1,27 @@
 # Guide for coders
 
-You will read 100 short descriptions of incidents at organisations and record what each text says. Plan for about four to six hours, in several sittings.
+You will read 100 short descriptions of incidents at organisations and label each one by choosing from fixed lists. This labelling is called "coding". No knowledge of computer security is needed. Plan for about four to six hours, in several sittings.
 
-## Before you start
+This file has two sheets, shown as tabs at the bottom of the window: "Guide" (this page) and "Coding" (where you work).
 
-- Type your name in the yellow cell at the top of the sheet.
+## Step by step
+
+1. Read this page to the end, including the examples.
+2. Open the "Coding" sheet and type your name in the yellow cell E1.
+3. Each row is one incident. Read the text in the `description` column.
+4. Fill in the yellow cells of that row from left to right. For `disruption`, `stop_type` and `cyber_status`, click the cell, then the small arrow beside it, and choose from the list.
+5. Copy into `evidence` the words that led to your choice of `stop_type`. Use `notes` only if you have a doubt.
+6. Go to the next row. Save often. You can stop at any time and continue later.
+7. When all 100 rows are done, check that "Missing" (cell B2) and "Problems" (cell D2) are both 0. "Missing" counts rows with an empty cell. "Problems" counts rows where `disruption` and `stop_type` contradict each other.
+
+## Rules
+
 - Do not sort, insert or delete rows or columns.
 - Work alone. Do not discuss any event with the other coder until both files are returned.
-- Use **only the text in the sheet**. Do not search the web, do not open the project repository, and do not use an AI tool or automatic classifier.
+- Use **only the text in the sheet**. Do not search the web, do not look for this study or its data online, and do not use an AI tool or a translation tool that rewrites the text. A dictionary is fine.
 - Do not use what you already know about an event, even if you remember it from the news.
 - Code the events in the order given. You may go back and correct a row.
-- If a text is hard to judge, choose the best value and explain in `notes`. Do not leave a field empty.
+- If a text is hard to judge, choose the best value and explain in `notes`. Leave no yellow cell empty except `notes`.
 
 ## What to fill in
 
@@ -53,4 +64,4 @@ You will read 100 short descriptions of incidents at organisations and record wh
 
 ## When you finish
 
-Check that the "Missing" and "Problems" counts at the top of the sheet are zero. Save the file under its original name and send it back to the researcher, not to the other coder.
+Save the file under its original name and send it back to the person who sent it to you, not to the other coder. If the rules are unclear, ask that person about the rule, not about a particular incident.
