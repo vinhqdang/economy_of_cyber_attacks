@@ -131,3 +131,12 @@ Note, 30 December 2026: searches made to trace listed owners displayed, unasked,
 - Uguet, C., & Jung, J. (2027). The economic impact of cyberattacks. Journal of Digital Economy, 6, 69-79.
 - Jaguar Land Rover figure: ONS, reported by RTE, https://www.rte.ie/news/business/2025/1113/1543704-uk-gdp-figures
 - LG Energy Solution quote: https://www.techtarget.com/news/lg-cyberattack-shows-how-uncertainty-can-drive-plant-shutdowns/877149/
+
+## Human coding: rules fixed before agreement was computed
+
+Written on 1 January 2027, after the sheets of coders 3 and 4 were checked for completeness and their answers counted, and before any agreement or comparison with the automated codes was computed.
+
+- The registration names two coders. Two more sheets (coders 3 and 4) were issued later, with the same 100 events and instructions. If the sheets of coders 1 and 2 are completed, that pair decides whether H1 is testable and coders 3 and 4 are an additional check. If they are not completed, coders 3 and 4 replace them and the reason is reported. The agreement of coders 3 and 4 is reported in every case.
+- Coder 3 returned the sheet twice. In the first version 26 rows broke the rule that `stop_type` is `none` only if `disruption` is 0, and 3 rows were empty. In the second, all 26 were changed to `none` with `disruption` left at 0. The second version is used; agreement with the first version is not used to choose between them.
+- Event E009 still breaks the rule in the second version. It is left out of the main figure, and both possible corrections (0 with `none`, 1 with `unclear`) are reported.
+- For event E074 one sentence of the description was missing from coder 3's sheet. The code is used as returned.
