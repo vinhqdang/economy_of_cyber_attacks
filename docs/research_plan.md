@@ -140,3 +140,7 @@ Written on 1 January 2027, after the sheets of coders 3 and 4 were checked for c
 - Coder 3 returned the sheet twice. In the first version 26 rows broke the rule that `stop_type` is `none` only if `disruption` is 0, and 3 rows were empty. In the second, all 26 were changed to `none` with `disruption` left at 0. The second version is used; agreement with the first version is not used to choose between them.
 - Event E009 still breaks the rule in the second version. It is left out of the main figure, and both possible corrections (0 with `none`, 1 with `unclear`) are reported.
 - For event E074 one sentence of the description was missing from coder 3's sheet. The code is used as returned.
+
+**Correction, added after agreement was computed.** The first rule above says that this coding decides whether H1 is testable. That is wrong. The registration applies the 0.6 limit to the human coding of the confirmatory sample (January to June 2027). The 100 events here are from October to December 2026 and test the instructions and the automated codes. The other rules are unchanged.
+
+**Result, coders 3 and 4, 99 events.** Kappa is 0.72 for `disruption`, 0.39 for `stop_type` (95% interval 0.27 to 0.51) and 0.25 for `cyber_status`. Where both saw a disruption (42 events), kappa for `stop_type` is 0.11. At least one field differs in 63 events. With E009 included, kappa for `stop_type` is 0.40 or 0.38, depending on the correction. Disagreements have not been settled, and nothing has been compared with the automated codes.
