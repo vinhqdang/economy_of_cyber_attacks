@@ -52,7 +52,7 @@ Paper: in `paper/`, run `pdflatex manuscript`, `bibtex manuscript`, then `pdflat
 - The hours-per-attack ratio assumes 900 working hours per semester; the 40.3 h benchmark covers IT staff only.
 - Ransomware counts are unverified claims by criminal groups. Country is missing for most records before 2024,
   and December 2026 is partial. They do not measure outages.
-- Event codes come from two automated passes and have not been validated by a human (`docs/codebook.md`).
+- Event codes come from two automated passes and have not been validated by a human (`docs/codebook.md`). In a first blind test, two people agreed poorly on the type of stop (kappa 0.39; see the end of `docs/research_plan.md`).
 
 ## Data credits
 
